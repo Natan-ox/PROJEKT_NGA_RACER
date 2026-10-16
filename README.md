@@ -1,28 +1,37 @@
-**<center><img width="592" height="91" alt="nga_racer_gif" src="https://github.com/user-attachments/assets/6d1c352e-e815-4333-9c6b-33dfadc6d968" /></center>**
-****
-**NGA RACER** to dynamiczna gra wyścigowa na komputery PC, inspirowana zręcznościowymi produkcjami w stylu *Starych wyścigówek na automaty*. Gracz wciela się w kierowcę samochodu wyścigowego i rywalizuje z przeciwnikami sterowanymi przez sztuczną inteligencję (AI) na zróżnicowanych trasach. Podczas wyścigów musi omijać przeszkody, unikać plam oleju powodujących poślizgi oraz walczyć o jak najlepsze czasy okrążeń.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6d1c352e-e815-4333-9c6b-33dfadc6d968" alt="NGA RACER Banner" width="600" />
+</p>
+
+<p align="center">
+  <img src="https://shields.io" alt="Platform PC">
+  <img src="https://shields.io" alt="Gatunek">
+  <img src="https://shields.io" alt="Status">
+</p>
 
 ---
 
-## Opis gry i najważniejsze funkcje
+**NGA RACER** to dynamiczna gra wyścigowa na komputery PC, inspirowana zręcznościowymi produkcjami w stylu *starych wyścigówek na automaty*. Gracz wciela się w kierowcę samochodu wyścigowego i rywalizuje z przeciwnikami sterowanymi przez sztuczną inteligencję (AI) na zróżnicowanych trasach. Podczas wyścigów musi omijać przeszkody, unikać plam oleju powodujących poślizgi oraz walczyć o jak najlepsze czasy okrążeń.
+
+---
+
+## 🎮 Opis gry i najważniejsze funkcje
 
 Gra oferuje zręcznościowy model jazdy, łączący dynamiczne sterowanie z fizyką pojazdów i efektami wizualnymi. Szczególny nacisk położono na płynność rozgrywki, zachowanie samochodów na torze oraz rywalizację z przeciwnikami sterowanymi przez AI.
 
-**Najważniejsze cechy gry:**
-
-* **Dynamiczny model jazdy:** Responsywne sterowanie pojazdem, uwzględniające poślizgi i zmiany zachowania samochodu po najechaniu na plamy oleju.
-* **Sztuczna inteligencja przeciwników:** Samochody AI poruszają się na podstawie punktów kontrolnych (*checkpoints*), dostosowują prędkość do charakterystyki zakrętów i wykazują naturalne odchylenia od optymalnej linii jazdy.
-* **System kontroli wyścigu:** Zliczanie okrążeń oraz mechanizmy zapobiegające nieuczciwemu skracaniu tras.
-* **Interfejs użytkownika:** Przejrzyste menu główne, ekrany wyścigu i tablice najlepszych wyników.
-* **Zapisywanie wyników:** Rejestrowanie czasów okrążeń oraz zapisywanie najlepszych rezultatów.
-* **Oprawa dźwiękowa i wizualna:** Efekty dźwiękowe oraz efekty cząsteczkowe wzbogacające wrażenia z rozgrywki.
-* **Różnorodne trasy:** Możliwość rywalizacji na wielu torach o odmiennym układzie.
+* 🏎️ **Dynamiczny model jazdy:** Responsywne sterowanie pojazdem, uwzględniające poślizgi i zmiany zachowania samochodu po najechaniu na plamy oleju.
+* 🤖 **Sztuczna inteligencja przeciwników:** Samochody AI poruszają się na podstawie punktów kontrolnych (*checkpoints*), dostosowują prędkość do zakrętów i wykazują naturalne odchylenia od linii jazdy.
+* 🏁 **System kontroli wyścigu:** Zliczanie okrążeń oraz mechanizmy zapobiegające nieuczciwemu skracaniu tras.
+* 🖥️ **Interfejs użytkownika:** Przejrzyste menu główne, ekrany wyścigu i tablice najlepszych wyników.
+* 💾 **Zapisywanie wyników:** Rejestrowanie czasów okrążeń oraz zapisywanie najlepszych rezultatów.
+* 🎵 **Oprawa dźwiękowa i wizualna:** Efekty dźwiękowe oraz efekty cząsteczkowe wzbogacające wrażenia z rozgrywki.
+* 🗺️ **Różnorodne trasy:** Możliwość rywalizacji na wielu torach o odmiennym układzie.
 
 ---
 
-## Plan realizacji projektu
+## 📅 Plan realizacji projektu
 
-Proces tworzenia gry został podzielony na etapy obejmujące implementację podstawowych mechanik, rozwój sztucznej inteligencji oraz przygotowanie kompletnej oprawy gry.
+<details>
+<summary><b>📌 Kliknij tutaj, aby rozwinąć pełną listę etapów (21 kroków)</b></summary>
 
 1. **Konfiguracja projektu i ruch pojazdu:** Przygotowanie środowiska oraz implementacja podstawowego sterowania samochodem.
 2. **Fizyka i kolizje:** Opracowanie interakcji pojazdu z otoczeniem toru.
@@ -46,34 +55,32 @@ Proces tworzenia gry został podzielony na etapy obejmujące implementację pods
 20. **Naturalne zachowanie AI:** Wprowadzenie odchyleń od optymalnej linii jazdy.
 21. **Finalizacja projektu:** Konfiguracja poziomów trudności i dopracowanie końcowej wersji gry.
 
+</details>
+
 ---
 
-## Wymagania sprzętowe
-
-Gra jest przeznaczona na komputery osobiste z systemem Windows lub Linux.
+## 💻 Wymagania sprzętowe
 
 | Parametr | Minimalne wymagania |
 | :--- | :--- |
-| **Pamięć RAM** | 4 GB |
-| **Procesor** | Obsługa instrukcji SSE2 lub SSE4.2 |
-| **Karta graficzna** | Obsługa OpenGL 3.3 lub Vulkan 1.0 |
-| **System operacyjny** | Windows / Linux (PC) |
+| 🧠 **Pamięć RAM** | 4 GB |
+| ⚙️ **Procesor** | Obsługa instrukcji SSE2 lub SSE4.2 |
+| 🔌 **Karta graficzna** | Obsługa OpenGL 3.3 lub Vulkan 1.0 |
+| 🪟 **System operacyjny** | Windows / Linux (PC) |
 
-*Uwaga: podane wymagania mają charakter orientacyjny. Ostateczne wymagania zależą od zastosowanego silnika gry, bibliotek i konfiguracji projektu.*
+> 💡 *Uwaga: podane wymagania mają charakter orientacyjny. Ostateczne wymagania zależą od zastosowanego silnika gry, bibliotek i konfiguracji projektu.*
 
 ---
 
-## Instalacja i uruchomienie
+## 🚀 Uruchomienie gry
 
-1. Pobierz najnowszą wersję gry z sekcji [Releases](https://github.com) lub sklonuj repozytorium projektu.
+1. Pobierz najnowszą wersję gry z sekcji **[Releases](https://github.com)** lub sklonuj repozytorium projektu.
 2. Jeśli dostępny jest instalator, uruchom go i postępuj zgodnie z instrukcjami. W przypadku wersji źródłowej przygotuj projekt zgodnie z dokumentacją.
 3. Uruchom plik wykonywalny gry.
 4. W menu głównym wybierz dostępny tryb rozgrywki i tor, a następnie rozpocznij wyścig.
 
-*Uwaga: przed publikacją dokumentacji należy zastąpić ogólny odnośnik do GitHuba adresem właściwego repozytorium.*
-
 ---
 
-## Grupa docelowa
+## 👥 Grupa docelowa
 
 NGA RACER jest przeznaczony dla miłośników gier wyścigowych, zręcznościowego modelu jazdy i rywalizacji z przeciwnikami sterowanymi przez sztuczną inteligencję. Dzięki dynamicznej rozgrywce i zróżnicowanym trasom projekt może zainteresować zarówno osoby szukające niezobowiązującej zabawy, jak i graczy chcących doskonalić swoje czasy przejazdu.
