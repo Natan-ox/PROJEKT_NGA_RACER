@@ -2,8 +2,8 @@
   <img src="https://github.com/user-attachments/assets/6d1c352e-e815-4333-9c6b-33dfadc6d968" alt="NGA RACER Banner" width="600" />
 </p>
 
-<p>
-  <center><img width="200" height="200" alt="nga_racer_logo_transparent" src="https://github.com/user-attachments/assets/1ad8b3de-23bc-438b-858b-f54324e2770c" /></center>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1ad8b3de-23bc-438b-858b-f54324e2770c" width="200" height="200" alt="nga_racer_logo_transparent">
 </p>
 
 ---
