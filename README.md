@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.gif" alt="NGA RACER Banner" width="80%" />
+  <img src="baner.gif" alt="NGA RACER Banner" width="80%" />
   <br><br>
   <img src="logo.png" alt="nga_racer_logo_transparent" width="40%" />
 </div>
