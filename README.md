@@ -2,6 +2,10 @@
   <img src="https://github.com/user-attachments/assets/6d1c352e-e815-4333-9c6b-33dfadc6d968" alt="NGA RACER Banner" width="600" />
 </p>
 
+<p>
+  <img width="1024" height="1024" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/1de6c5fb-6560-44c5-8328-5775b11f3fe1" />
+</p>
+
 ---
 
 **<b>N</b>itro <b>G</b>rand <b>R</b>acer RACER** to dynamiczna gra wyścigowa na komputery PC, inspirowana zręcznościowymi produkcjami w stylu *starych wyścigówek na automaty*. Gracz wciela się w kierowcę samochodu wyścigowego i rywalizuje z przeciwnikami sterowanymi przez sztuczną inteligencję (AI) na zróżnicowanych trasach. Podczas wyścigów musi omijać przeszkody, unikać plam oleju powodujących poślizgi oraz walczyć o jak najlepsze czasy okrążeń.
