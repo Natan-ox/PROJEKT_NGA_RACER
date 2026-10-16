@@ -1,6 +1,6 @@
 <div align="center">
 
-![NGA RACER Banner](banner.png)
+![NGA RACER Banner](banner.gif)
 
 ![nga_racer_logo_transparent](logo.png)
 
