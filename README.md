@@ -2,36 +2,30 @@
   <img src="https://github.com/user-attachments/assets/6d1c352e-e815-4333-9c6b-33dfadc6d968" alt="NGA RACER Banner" width="600" />
 </p>
 
-<p align="center">
-  <img src="https://shields.io" alt="Platform PC">
-  <img src="https://shields.io" alt="Gatunek">
-  <img src="https://shields.io" alt="Status">
-</p>
-
 ---
 
 **NGA RACER** to dynamiczna gra wyścigowa na komputery PC, inspirowana zręcznościowymi produkcjami w stylu *starych wyścigówek na automaty*. Gracz wciela się w kierowcę samochodu wyścigowego i rywalizuje z przeciwnikami sterowanymi przez sztuczną inteligencję (AI) na zróżnicowanych trasach. Podczas wyścigów musi omijać przeszkody, unikać plam oleju powodujących poślizgi oraz walczyć o jak najlepsze czasy okrążeń.
 
 ---
 
-## 🎮 Opis gry i najważniejsze funkcje
+##  Opis gry i najważniejsze funkcje
 
 Gra oferuje zręcznościowy model jazdy, łączący dynamiczne sterowanie z fizyką pojazdów i efektami wizualnymi. Szczególny nacisk położono na płynność rozgrywki, zachowanie samochodów na torze oraz rywalizację z przeciwnikami sterowanymi przez AI.
 
-* 🏎️ **Dynamiczny model jazdy:** Responsywne sterowanie pojazdem, uwzględniające poślizgi i zmiany zachowania samochodu po najechaniu na plamy oleju.
-* 🤖 **Sztuczna inteligencja przeciwników:** Samochody AI poruszają się na podstawie punktów kontrolnych (*checkpoints*), dostosowują prędkość do zakrętów i wykazują naturalne odchylenia od linii jazdy.
-* 🏁 **System kontroli wyścigu:** Zliczanie okrążeń oraz mechanizmy zapobiegające nieuczciwemu skracaniu tras.
-* 🖥️ **Interfejs użytkownika:** Przejrzyste menu główne, ekrany wyścigu i tablice najlepszych wyników.
-* 💾 **Zapisywanie wyników:** Rejestrowanie czasów okrążeń oraz zapisywanie najlepszych rezultatów.
-* 🎵 **Oprawa dźwiękowa i wizualna:** Efekty dźwiękowe oraz efekty cząsteczkowe wzbogacające wrażenia z rozgrywki.
-* 🗺️ **Różnorodne trasy:** Możliwość rywalizacji na wielu torach o odmiennym układzie.
+*  **Dynamiczny model jazdy:** Responsywne sterowanie pojazdem, uwzględniające poślizgi i zmiany zachowania samochodu po najechaniu na plamy oleju.
+*  **Sztuczna inteligencja przeciwników:** Samochody AI poruszają się na podstawie punktów kontrolnych (*checkpoints*), dostosowują prędkość do zakrętów i wykazują naturalne odchylenia od linii jazdy.
+*  **System kontroli wyścigu:** Zliczanie okrążeń oraz mechanizmy zapobiegające nieuczciwemu skracaniu tras.
+*  **Interfejs użytkownika:** Przejrzyste menu główne, ekrany wyścigu i tablice najlepszych wyników.
+*  **Zapisywanie wyników:** Rejestrowanie czasów okrążeń oraz zapisywanie najlepszych rezultatów.
+*  **Oprawa dźwiękowa i wizualna:** Efekty dźwiękowe oraz efekty cząsteczkowe wzbogacające wrażenia z rozgrywki.
+*  **Różnorodne trasy:** Możliwość rywalizacji na wielu torach o odmiennym układzie.
 
 ---
 
-## 📅 Plan realizacji projektu
+##  Plan realizacji projektu
 
 <details>
-<summary><b>📌 Kliknij tutaj, aby rozwinąć pełną listę etapów (21 kroków)</b></summary>
+<summary><b> Kliknij tutaj, aby rozwinąć pełną listę etapów (21 kroków)</b></summary>
 
 1. **Konfiguracja projektu i ruch pojazdu:** Przygotowanie środowiska oraz implementacja podstawowego sterowania samochodem.
 2. **Fizyka i kolizje:** Opracowanie interakcji pojazdu z otoczeniem toru.
@@ -59,20 +53,20 @@ Gra oferuje zręcznościowy model jazdy, łączący dynamiczne sterowanie z fizy
 
 ---
 
-## 💻 Wymagania sprzętowe
+##  Wymagania sprzętowe
 
 | Parametr | Minimalne wymagania |
 | :--- | :--- |
-| 🧠 **Pamięć RAM** | 4 GB |
-| ⚙️ **Procesor** | Obsługa instrukcji SSE2 lub SSE4.2 |
-| 🔌 **Karta graficzna** | Obsługa OpenGL 3.3 lub Vulkan 1.0 |
-| 🪟 **System operacyjny** | Windows / Linux (PC) |
+|  **Pamięć RAM** | 4 GB |
+|  **Procesor** | Obsługa instrukcji SSE2 lub SSE4.2 |
+|  **Karta graficzna** | Obsługa OpenGL 3.3 lub Vulkan 1.0 |
+|  **System operacyjny** | Windows / Linux (PC) |
 
-> 💡 *Uwaga: podane wymagania mają charakter orientacyjny. Ostateczne wymagania zależą od zastosowanego silnika gry, bibliotek i konfiguracji projektu.*
+>  *Uwaga: podane wymagania mają charakter orientacyjny. Ostateczne wymagania zależą od zastosowanego silnika gry, bibliotek i konfiguracji projektu.*
 
 ---
 
-## 🚀 Uruchomienie gry
+##  Uruchomienie gry
 
 1. Pobierz najnowszą wersję gry z sekcji **[Releases](https://github.com)** lub sklonuj repozytorium projektu.
 2. Jeśli dostępny jest instalator, uruchom go i postępuj zgodnie z instrukcjami. W przypadku wersji źródłowej przygotuj projekt zgodnie z dokumentacją.
@@ -81,6 +75,6 @@ Gra oferuje zręcznościowy model jazdy, łączący dynamiczne sterowanie z fizy
 
 ---
 
-## 👥 Grupa docelowa
+##  Grupa docelowa
 
 NGA RACER jest przeznaczony dla miłośników gier wyścigowych, zręcznościowego modelu jazdy i rywalizacji z przeciwnikami sterowanymi przez sztuczną inteligencję. Dzięki dynamicznej rozgrywce i zróżnicowanym trasom projekt może zainteresować zarówno osoby szukające niezobowiązującej zabawy, jak i graczy chcących doskonalić swoje czasy przejazdu.
