@@ -1,5 +1,4 @@
-# NGA RACER
-
+**<center><img width="592" height="91" alt="nga_racer_gif" src="https://github.com/user-attachments/assets/6d1c352e-e815-4333-9c6b-33dfadc6d968" /></center>**
 **NGA RACER** to dynamiczna gra wyścigowa na komputery PC, inspirowana zręcznościowymi produkcjami w stylu *Starych wyścigówek na automaty*. Gracz wciela się w kierowcę samochodu wyścigowego i rywalizuje z przeciwnikami sterowanymi przez sztuczną inteligencję (AI) na zróżnicowanych trasach. Podczas wyścigów musi omijać przeszkody, unikać plam oleju powodujących poślizgi oraz walczyć o jak najlepsze czasy okrążeń.
 
 ---
