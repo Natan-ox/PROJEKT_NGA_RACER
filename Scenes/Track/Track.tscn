@@ -1,10 +1,12 @@
 [gd_scene format=3 uid="uid://b20017pyiu7g4"]
 
+[ext_resource type="Script" uid="uid://b0yak2wr5ac4s" path="res://Scenes/Track/Track.gd" id="1_0do6f"]
 [ext_resource type="Texture2D" uid="uid://c1m5vk3rejca7" path="res://Assets/Images/Monaco.png" id="1_fv5kj"]
 [ext_resource type="Texture2D" uid="uid://2msta3ane5h5" path="res://Assets/Images/WaterBg.png" id="1_okhpi"]
 [ext_resource type="PackedScene" uid="uid://c3k2t3xipjug1" path="res://Scenes/Car/Car.tscn" id="3_0ld5s"]
 
 [node name="Track" type="Node" unique_id=1310042911]
+script = ExtResource("1_0do6f")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=2145213220]
 position = Vector2(580, 320)
@@ -18,3 +20,15 @@ texture = ExtResource("1_fv5kj")
 
 [node name="Car" parent="TrackImage" unique_id=742517224 instance=ExtResource("3_0ld5s")]
 position = Vector2(10, 203.74998)
+
+[node name="TrackCollision" type="Area2D" parent="." unique_id=1269830718]
+collision_layer = 0
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="TrackCollision" unique_id=1121376771]
+rotation = 0.0032226734
+polygon = PackedVector2Array(348, 175, 310.65903, 203.99991, 263, 244, 236, 275, 214, 307, 199, 338, 194, 357, 192, 368, 195, 408, 214, 418, 251.35222, 419.19217, 302.33264, 413.02783, 369.29358, 400.81198, 425.2643, 391.63153, 485, 391, 530.27985, 396.29312, 612.3471, 417.02878, 716.4561, 450.69345, 776.5364, 475.49997, 718.4046, 434.6871, 682.2759, 394.8033, 665.0762, 332.8584, 674, 282, 695.8214, 253.75891, 720.76324, 235.67844, 759.73083, 225.55283, 801.7274, 224.41747, 848.74646, 230.26598, 890.7688, 237.13057, 944.79114, 243.95651, 867.64, 197.20491, 791.5212, 160.45003, 745.4667, 143.59834, 727.4409, 135.6564, 722, 140, 651.6863, 211.90092, 591.9025, 279.09393, 564.9896, 306.18082, 533.05426, 326.28384, 496, 331, 450.9935, 307.5482, 415.86795, 268.6612, 392.76172, 235.73547)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="TrackCollision" unique_id=377600935]
+polygon = PackedVector2Array(504, 184, 453, 110, 415, 61, 391, 45, 368, 40, 338, 46, 306, 58, 251, 91, 201, 128, 163, 165, 125, 211, 97, 257, 75, 311, 67, 360, 66, 394, 72, 427, 81, 457, 92, 478, 107, 498, 130, 517, 160, 533, 199, 543, 255, 544, 326, 535, 406, 522, 462, 517, 507, 522, 561, 533, 602, 545, 641, 559, 696, 580, 757, 600, 810, 615, 856, 622, 892, 619, 914, 611, 940, 591, 958, 564, 966, 536, 966, 507, 951, 470, 918, 431, 804, 350, 854, 358, 910, 367, 964, 369, 998, 364, 1024, 356, 1054, 335, 1071, 314, 1081, 285, 1084, 255, 1078, 222, 1059, 190, 1032, 161, 974, 119, 913, 82, 833, 46, 781, 27, 737, 14, 710, 14, 668, 29, 623, 65, 586, 99, 541, 150, 507, 185, 512, -119, 1189, -119, 1188, 745, -99, 741, -94, 112, 434, -168)
+
+[connection signal="area_entered" from="TrackCollision" to="." method="_on_track_collision_area_entered"]
