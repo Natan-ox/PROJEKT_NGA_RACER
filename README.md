@@ -1,10 +1,11 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/6d1c352e-e815-4333-9c6b-33dfadc6d968" alt="NGA RACER Banner" style="max-width: 100%;" width="100%" />
+
+![NGA RACER Banner](images/6d1c352e-e815-4333-9c6b-33dfadc6d968.png)
+
+![nga_racer_logo_transparent](images/1ad8b3de-23bc-438b-858b-f54324e2770c.png)
+
 </div>
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/1ad8b3de-23bc-438b-858b-f54324e2770c" alt="nga_racer_logo_transparent" width="50%" />
-</div>
 
 
 ---
