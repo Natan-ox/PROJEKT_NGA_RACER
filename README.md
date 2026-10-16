@@ -1,9 +1,7 @@
 <div align="center">
-
-![NGA RACER Banner](banner.gif)
-
-![nga_racer_logo_transparent](logo.png)
-
+  <img src="banner.gif" alt="NGA RACER Banner" width="80%" />
+  <br><br>
+  <img src="logo.png" alt="nga_racer_logo_transparent" width="40%" />
 </div>
 
 
