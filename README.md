@@ -72,7 +72,7 @@ Gra oferuje zręcznościowy model jazdy, łączący dynamiczne sterowanie z fizy
 
 ##  Uruchomienie gry
 
-1. Pobierz najnowszą wersję gry z sekcji **[Releases](https://github.com)** lub sklonuj repozytorium projektu.
+1. Pobierz najnowszą wersję gry z sekcji **[Releases](https://github.com/Natan-ox/PROJEKT_NGA_RACER/releases)** lub sklonuj repozytorium projektu.
 2. Jeśli dostępny jest instalator, uruchom go i postępuj zgodnie z instrukcjami. W przypadku wersji źródłowej przygotuj projekt zgodnie z dokumentacją.
 3. Uruchom plik wykonywalny gry.
 4. W menu głównym wybierz dostępny tryb rozgrywki i tor, a następnie rozpocznij wyścig.
