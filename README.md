@@ -3,7 +3,7 @@
 </p>
 
 <p>
-  <img width="200" height="200" alt="nga_racer_logo_transparent" src="https://github.com/user-attachments/assets/1ad8b3de-23bc-438b-858b-f54324e2770c" />
+  <center><img width="200" height="200" alt="nga_racer_logo_transparent" src="https://github.com/user-attachments/assets/1ad8b3de-23bc-438b-858b-f54324e2770c" /></center>
 </p>
 
 ---
