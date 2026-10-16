@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c3k2t3xipjug1"]
+
+[ext_resource type="Script" uid="uid://nvv8viav4qbh" path="res://Scenes/Car/Car.gd" id="1_6tdsx"]
+[ext_resource type="Texture2D" uid="uid://pndhsqg7v7iu" path="res://Assets/Images/CarBlue.png" id="1_fnsqd"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bhunq"]
+radius = 9.0
+height = 34.0
+
+[node name="Car" type="Area2D" unique_id=742517224]
+script = ExtResource("1_6tdsx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2037663898]
+rotation = 1.5707964
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_fnsqd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1390194090]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_bhunq")

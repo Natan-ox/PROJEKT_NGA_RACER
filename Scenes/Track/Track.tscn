@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b20017pyiu7g4"]
+
+[ext_resource type="Texture2D" uid="uid://c1m5vk3rejca7" path="res://Assets/Images/Monaco.png" id="1_fv5kj"]
+[ext_resource type="Texture2D" uid="uid://2msta3ane5h5" path="res://Assets/Images/WaterBg.png" id="1_okhpi"]
+[ext_resource type="PackedScene" uid="uid://c3k2t3xipjug1" path="res://Scenes/Car/Car.tscn" id="3_0ld5s"]
+
+[node name="Track" type="Node" unique_id=1310042911]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=2145213220]
+position = Vector2(580, 320)
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("1_okhpi")
+
+[node name="TrackImage" type="Sprite2D" parent="." unique_id=117365448]
+position = Vector2(579, 323)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("1_fv5kj")
+
+[node name="Car" parent="TrackImage" unique_id=742517224 instance=ExtResource("3_0ld5s")]
+position = Vector2(10, 203.74998)
