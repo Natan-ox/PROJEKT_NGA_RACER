@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://qd66hx1yk5ef"]
+
+[ext_resource type="Script" uid="uid://b0r46fkg858o0" path="res://Scenes/OilDropper/OilDropper.gd" id="1_f7gkg"]
+[ext_resource type="Texture2D" uid="uid://cnd8oqwdybwvd" path="res://Assets/Images/Dot_zolty.png" id="1_plil5"]
+
+[node name="OilDropper" type="PathFollow2D" unique_id=1079592942]
+script = ExtResource("1_f7gkg")
+
+[node name="DebugDot" type="Sprite2D" parent="." unique_id=468977777]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("1_plil5")
+
+[node name="DropTimer" type="Timer" parent="." unique_id=206710986]
+one_shot = true
+
+[connection signal="timeout" from="DropTimer" to="." method="_on_drop_timer_timeout"]
