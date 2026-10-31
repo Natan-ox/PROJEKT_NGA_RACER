@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dwlot31x6r6vk"]
+
+[ext_resource type="Script" uid="uid://kga1w2ljlqh2" path="res://Scenes/Verification/Verification.gd" id="1_2m4uy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
+size = Vector2(160, 5)
+
+[node name="Verification" type="Area2D" unique_id=1123757987]
+collision_layer = 0
+script = ExtResource("1_2m4uy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=708933830]
+shape = SubResource("RectangleShape2D_bhunq")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

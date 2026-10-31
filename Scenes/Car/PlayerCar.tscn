@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c12bxk2bmctsh"]
+
+[ext_resource type="PackedScene" uid="uid://c3k2t3xipjug1" path="res://Scenes/Car/Car.tscn" id="1_6m6i8"]
+[ext_resource type="Script" uid="uid://c4h0hhdn2gk3w" path="res://Scenes/Car/PlayerCar.gd" id="2_3qauk"]
+
+[node name="PlayerCar" unique_id=742517224 instance=ExtResource("1_6m6i8")]
+script = ExtResource("2_3qauk")
+predkosc_max = 380.0
+tarcie = 300.0
+przyspieszenie = 150.0
+sila_skretu = 6.0
+min_wspolczynnik_skretu = 0.5

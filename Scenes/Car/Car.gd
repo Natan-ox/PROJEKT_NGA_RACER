@@ -4,66 +4,38 @@ class_name Car
 
 enum CarState { DRIVING, BOUNCING, SLIPPING }
 
-@export var predkosc_max: float = 380.0
-@export var tarcie: float = 300.0
-@export var przyspieszenie: float = 150.0
-@export var sila_skretu: float = 6.0
-@export var min_wspolczynnik_skretu: float = 0.5
+@export var car_texture: Texture2D = preload("res://Assets/Images/CarBlue.png")
+@export var car_name: String = "Ptoszek"
+@export var car_number: int = 0
 @export var bounce_time: float = 0.8
 @export var bounce_force: float = 30.0
 @export var slip_speed_range: Vector2 = Vector2(0.2, 0.5)
 
 
 @onready var crash_effect: CPUParticles2D = $CrashEffect
+@onready var car_sprite: Sprite2D = $CarSprite
 
 
-var _throttle: float = 0.0
 var _velocity: float = 0.0
-var _steer: float = 0.0
 var _bounce_tween: Tween
 var _bounce_target: Vector2 = Vector2.ZERO
 var _slip_tween: Tween
 var _state: CarState = CarState.DRIVING
+var _lap_time: float = 0.0
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	car_sprite.texture = car_texture
+
+
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
-	_throttle = Input.get_action_strength("ui_up")
-	_steer = Input.get_axis("ui_left", "ui_right")
-
-func _physics_process(delta: float) -> void:
-	if _state != CarState.DRIVING : return
-	apply_throttle(delta)
-	apply_rotation(delta)
-	position += transform.x * _velocity * delta
+func _process(delta: float) -> void:
+	_lap_time += delta
 
 
-
-
-func apply_throttle(delta:float) -> void:
-	if _throttle > 0.0:
-		_velocity += przyspieszenie * delta
-	else:
-		_velocity -= tarcie * delta
-		
-	_velocity = clampf(_velocity, 0.0, predkosc_max)
-	
-	
-
-func get_steer_factor() -> float:
-	return clampf(
-		1.0 - pow(_velocity / predkosc_max, 2.0),
-		min_wspolczynnik_skretu,
-		1.0
-	) * sila_skretu
-
-func apply_rotation(delta: float) -> void:
-	rotate(sila_skretu * delta * _steer)
 
 #region state
 
@@ -141,3 +113,6 @@ func hit_oil()->void:
 	change_state(CarState.SLIPPING)
 
 #endregion
+
+func lap_completed() -> void:
+	_lap_time = 0.0

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://q31cp4qw1vmj"]
+
+[ext_resource type="Script" uid="uid://dfjdyn12oldmc" path="res://Scenes/TrackProcessor/TrackProcessor.gd" id="1_gdbed"]
+
+[node name="TrackProcessor" type="PathFollow2D" unique_id=1415822981]
+loop = false
+script = ExtResource("1_gdbed")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cqu3oxtw5ie5y"]
+
+[ext_resource type="PackedScene" uid="uid://c3k2t3xipjug1" path="res://Scenes/Car/Car.tscn" id="1_dy7ph"]
+[ext_resource type="Script" uid="uid://da3ktrrg62hys" path="res://Scenes/Car/CpuCar.gd" id="2_cv55x"]
+[ext_resource type="Texture2D" uid="uid://cnd8oqwdybwvd" path="res://Assets/Images/Dot_zolty.png" id="3_or3o6"]
+
+[node name="CpuCar" unique_id=742517224 instance=ExtResource("1_dy7ph")]
+script = ExtResource("2_cv55x")
+debug = true
+waypoint_distance = 20.0
+
+[node name="TargetSprite" type="Sprite2D" parent="." index="3" unique_id=1500514935]
+modulate = Color(0.99999994, 0.22953573, 0.17418528, 1)
+top_level = true
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("3_or3o6")

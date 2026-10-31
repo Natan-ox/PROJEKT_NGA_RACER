@@ -3,8 +3,8 @@
 [ext_resource type="Script" uid="uid://b0yak2wr5ac4s" path="res://Scenes/Track/Track.gd" id="1_0do6f"]
 [ext_resource type="Texture2D" uid="uid://c1m5vk3rejca7" path="res://Assets/Images/RegularTrack.png" id="1_fv5kj"]
 [ext_resource type="Texture2D" uid="uid://bv4p2obeldpqh" path="res://Assets/Images/GrassBg.png" id="2_0do6f"]
-[ext_resource type="PackedScene" uid="uid://c3k2t3xipjug1" path="res://Scenes/Car/Car.tscn" id="3_0ld5s"]
 [ext_resource type="Texture2D" uid="uid://ckan0jdidrbr7" path="res://Assets/Images/Elementy/Trawa/Drzewo_dab.png" id="5_iwdkm"]
+[ext_resource type="PackedScene" uid="uid://q31cp4qw1vmj" path="res://Scenes/TrackProcessor/TrackProcessor.tscn" id="5_jwe73"]
 [ext_resource type="PackedScene" uid="uid://qd66hx1yk5ef" path="res://Scenes/OilDropper/OilDropper.tscn" id="5_np2yo"]
 [ext_resource type="Texture2D" uid="uid://ff4hdi6rp7qb" path="res://Assets/Images/Elementy/Trawa/Krzak_kwitnacy.png" id="5_t887p"]
 [ext_resource type="Texture2D" uid="uid://dst78gd8253v" path="res://Assets/Images/Elementy/Metal/Bariera_betonowa.png" id="6_pptq5"]
@@ -17,12 +17,21 @@
 [ext_resource type="Texture2D" uid="uid://bcrduo8ddweco" path="res://Assets/Images/Elementy/Trawa/Krzak.png" id="11_m1acf"]
 [ext_resource type="Texture2D" uid="uid://bsn0j8mj3sdp0" path="res://Assets/Images/Elementy/Trawa/Klomb_kwiatow.png" id="12_cc6kv"]
 [ext_resource type="Texture2D" uid="uid://yeeetsijipji" path="res://Assets/Images/Elementy/Trawa/Drzewo_jasne.png" id="13_yb8n5"]
+[ext_resource type="Texture2D" uid="uid://dec3bup5l0rha" path="res://Assets/Images/FinishLine.png" id="18_dc0yh"]
+[ext_resource type="PackedScene" uid="uid://dwlot31x6r6vk" path="res://Scenes/Verification/Verification.tscn" id="19_o38pm"]
+[ext_resource type="PackedScene" uid="uid://cdvbcsvhwledw" path="res://Scenes/RaceController/RaceController.tscn" id="20_fqr31"]
+[ext_resource type="PackedScene" uid="uid://c12bxk2bmctsh" path="res://Scenes/Car/PlayerCar.tscn" id="20_jwe73"]
+[ext_resource type="PackedScene" uid="uid://cqu3oxtw5ie5y" path="res://Scenes/Car/CpuCar.tscn" id="21_whiey"]
+[ext_resource type="Texture2D" uid="uid://b7wmt1hcagsow" path="res://Assets/Images/CarRed.png" id="22_ycchi"]
 
 [sub_resource type="Curve2D" id="Curve2D_bhunq"]
 _data = {
-"points": PackedVector2Array(0, 0, 74.51056, 28.280144, 638, 492, 5.582349, 15.534156, 0, 0, 761, 461, -51.08721, 43.30587, 50.67743, -30.079414, 794, 341, 0, 0, -4.3038273, -2.9119644, 897, 289, 0.948555, 63.13927, -0.5279579, -129.73311, 957, 231, 0, 0, -45.213707, -9.463333, 718, 108, 41.39875, -14.570717, -36.674107, 14.897592, 507, 213, 51.61818, -1.9117844, -93.35881, 14.975645, 348, 150, 0, 0, 0, 0, 174, 250, -77.10865, -75.70667, 57.48099, 41.007782, 188, 443, 10.164322, -6.3088894, 0, 0, 426, 458, -130.42107, -46.034706, 122.22491, 49.44977, 638, 492)
+"points": PackedVector2Array(-74.51056, -28.280144, 74.51056, 28.280144, 638, 492, -8.437406, 14.13218, 8.437406, -14.13218, 767, 468, -28.185944, 40.761284, 28.185944, -40.761284, 794, 341, 0, 0, -4.3038273, -2.9119644, 897, 289, 0.948555, 63.13927, -0.5279579, -129.73311, 957, 231, 0, 0, -45.213707, -9.463333, 718, 108, 41.39875, -14.570717, -36.674107, 14.897592, 507, 213, 51.61818, -1.9117844, -93.35881, 14.975645, 348, 150, 0, 0, 0, 0, 174, 250, -77.10865, -75.70667, 57.48099, 41.007782, 188, 443, 10.164322, -6.3088894, 0, 0, 426, 458, -130.42107, -46.034706, 122.22491, 49.44977, 638, 492)
 }
 point_count = 12
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
+size = Vector2(128.0639, 4.4437256)
 
 [node name="Track" type="Node" unique_id=1310042911]
 script = ExtResource("1_0do6f")
@@ -37,11 +46,8 @@ position = Vector2(579, 323)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("1_fv5kj")
 
-[node name="Car" parent="TrackImage" unique_id=742517224 instance=ExtResource("3_0ld5s")]
-position = Vector2(10, 203.74998)
-
 [node name="TrackCollision" type="Area2D" parent="." unique_id=1269830718]
-collision_layer = 0
+collision_layer = 2
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="TrackCollision" unique_id=1121376771]
 rotation = 0.0032226734
@@ -58,14 +64,11 @@ position = Vector2(638, 492)
 rotation = 0.36274984
 debug = false
 oil_container = NodePath("../../OilContainer")
-drop_time_var = Vector2(2, 5)
+drop_time_var = Vector2(300, 500)
 
-[node name="OilDropper2" parent="TrackPath" unique_id=1372643906 node_paths=PackedStringArray("oil_container") instance=ExtResource("5_np2yo")]
+[node name="TrackProcessor" parent="TrackPath" unique_id=1415822981 instance=ExtResource("5_jwe73")]
 position = Vector2(638, 492)
 rotation = 0.36274984
-debug = false
-oil_container = NodePath("../../OilContainer")
-drop_time_var = Vector2(2, 5)
 
 [node name="OilContainer" type="Node" parent="." unique_id=1624116715]
 
@@ -349,4 +352,46 @@ rotation = 0.80110615
 scale = Vector2(0.6633067, 0.49341038)
 texture = ExtResource("6_pptq5")
 
+[node name="StartLine" type="Area2D" parent="." unique_id=1550417162]
+position = Vector2(638, 492)
+rotation = -1.219891
+collision_layer = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="StartLine" unique_id=373003946]
+scale = Vector2(1, 0.5)
+texture = ExtResource("18_dc0yh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StartLine" unique_id=1063911622]
+position = Vector2(-0.1257782, 0)
+shape = SubResource("RectangleShape2D_bhunq")
+
+[node name="VerificationsHolder" type="Node" parent="." unique_id=1266259168]
+
+[node name="Verification" parent="VerificationsHolder" unique_id=1123757987 instance=ExtResource("19_o38pm")]
+position = Vector2(771, 401)
+rotation = -0.36593062
+
+[node name="Verification2" parent="VerificationsHolder" unique_id=715387618 instance=ExtResource("19_o38pm")]
+position = Vector2(637, 132)
+rotation = -2.4620855
+
+[node name="Verification3" parent="VerificationsHolder" unique_id=1899397844 instance=ExtResource("19_o38pm")]
+position = Vector2(196, 223.00002)
+rotation = -2.4620855
+
+[node name="CarsHolder" type="Node" parent="." unique_id=1577156834]
+
+[node name="PlayerCar" parent="CarsHolder" unique_id=742517224 instance=ExtResource("20_jwe73")]
+position = Vector2(265, 504)
+
+[node name="CpuCar" parent="CarsHolder" unique_id=637499860 instance=ExtResource("21_whiey")]
+position = Vector2(534, 442)
+debug = false
+car_texture = ExtResource("22_ycchi")
+
+[node name="RaceController" parent="." unique_id=2085067703 instance=ExtResource("20_fqr31")]
+
+[node name="WaypointsHolder" type="Node" parent="." unique_id=887740842]
+
 [connection signal="area_entered" from="TrackCollision" to="." method="_on_track_collision_area_entered"]
+[connection signal="area_entered" from="StartLine" to="." method="_on_start_line_area_entered"]
