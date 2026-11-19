@@ -2,7 +2,7 @@ extends Area2D
 
 class_name Car
 
-enum CarState { DRIVING, BOUNCING, SLIPPING }
+enum CarState { WAITING, DRIVING, BOUNCING, SLIPPING, RACEOVER }
 
 @export var car_texture: Texture2D = preload("res://Assets/Images/CarBlue.png")
 @export var car_name: String = "Ptoszek"
@@ -20,16 +20,23 @@ var _velocity: float = 0.0
 var _bounce_tween: Tween
 var _bounce_target: Vector2 = Vector2.ZERO
 var _slip_tween: Tween
-var _state: CarState = CarState.DRIVING
+var _state: CarState = CarState.WAITING
 var _lap_time: float = 0.0
+var _verifications_count: int = 0
+var _verifications_passed: Array[int] = []
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	EventHub.on_race_start.connect(on_race_start)
+	set_physics_process(false)
 	car_sprite.texture = car_texture
 
+func on_race_start() -> void:
+	change_state(CarState.DRIVING)
 
-
+func setup(vc: int) -> void:
+	_verifications_count = vc
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -41,6 +48,7 @@ func _process(delta: float) -> void:
 
 func change_state(new_state: CarState)->void:
 	if new_state == _state: return
+	if _state == CarState.RACEOVER: return
 	_state = new_state
 	
 	match new_state:
@@ -48,6 +56,10 @@ func change_state(new_state: CarState)->void:
 			bounce()
 		CarState.SLIPPING:
 			slip_on_oil()
+		CarState.DRIVING:
+			set_physics_process(true)
+		CarState.RACEOVER:
+			set_physics_process(false)
 
 #endregion
 
@@ -114,5 +126,17 @@ func hit_oil()->void:
 
 #endregion
 
+
 func lap_completed() -> void:
+	if _verifications_count == _verifications_passed.size():
+		var lcd: LapCompleteData = LapCompleteData.new(self, _lap_time)
+		print("Okrążenie zakończone %s" % lcd)
+		EventHub.emit_on_lap_completed(lcd)
+	_verifications_passed.clear()
 	_lap_time = 0.0
+
+
+func hit_verification(verification_id: int)-> void:
+	if verification_id not in _verifications_passed:
+		_verifications_passed.append(verification_id)
+		pass

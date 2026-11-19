@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dn5u7vhkh8l5y"]
+
+[ext_resource type="Script" uid="uid://oft44lp2oqal" path="res://Scenes/Ui/CarUi/CarUi.gd" id="1_lrv2o"]
+[ext_resource type="LabelSettings" uid="uid://bgbhgiu2gty7u" path="res://Resources/UiLabel14.tres" id="1_qqw0r"]
+
+[node name="CarUi" type="VBoxContainer" unique_id=161374217]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_lrv2o")
+
+[node name="NameLabel" type="Label" parent="." unique_id=92754909]
+layout_mode = 2
+text = "nazwa"
+label_settings = ExtResource("1_qqw0r")
+vertical_alignment = 1
+
+[node name="LapLabel" type="Label" parent="." unique_id=891578801]
+layout_mode = 2
+text = "Okrażenie: 00"
+label_settings = ExtResource("1_qqw0r")
+vertical_alignment = 1
+
+[node name="LastLapLabel" type="Label" parent="." unique_id=2112899603]
+layout_mode = 2
+text = "Ostatnie: 8.99"
+label_settings = ExtResource("1_qqw0r")
+vertical_alignment = 1

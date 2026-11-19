@@ -8,9 +8,11 @@
 script = ExtResource("2_cv55x")
 debug = true
 waypoint_distance = 20.0
+max_top_speed_limit = 350.0
+min_top_speed_limit = 300.0
 
 [node name="TargetSprite" type="Sprite2D" parent="." index="3" unique_id=1500514935]
 modulate = Color(0.99999994, 0.22953573, 0.17418528, 1)
 top_level = true
-scale = Vector2(0.15, 0.15)
+scale = Vector2(0.05, 0.05)
 texture = ExtResource("3_or3o6")

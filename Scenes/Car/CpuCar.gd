@@ -9,6 +9,8 @@ const STEER_REACTION_MAX: float = 9.0
 
 @export var debug: bool = true
 @export var waypoint_distance: float = 20.0
+@export var max_top_speed_limit: float = 350.0
+@export var min_top_speed_limit: float = 300.0
 
 
 @onready var target_sprite: Sprite2D = $TargetSprite
@@ -23,6 +25,7 @@ var _next_waypoint: Waypoint
 func _ready() -> void:
 	super()
 	target_sprite.visible = debug
+	_target_speed = randf_range(min_top_speed_limit, max_top_speed_limit)
 
 
 func update_waypoint() -> void:
@@ -36,9 +39,13 @@ func set_next_waypoint(wp: Waypoint) -> void:
 	target_sprite.global_position = _adjusted_waypoint_target
 
 func _physics_process(delta: float) -> void:
-	if _state != CarState.DRIVING: return
-	if !_next_waypoint: return
-	
+	if !_next_waypoint: 
+		return
+	if _state == CarState.SLIPPING: 
+		update_waypoint()
+	if _state != CarState.DRIVING: 
+		return
+		
 	var ta: float = (_adjusted_waypoint_target - global_position).angle()
 	rotation = lerp_angle(rotation, ta, _steer_reaction * delta)
 	_velocity = lerp(_velocity, _target_speed, delta)

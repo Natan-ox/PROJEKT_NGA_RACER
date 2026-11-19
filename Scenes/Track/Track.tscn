@@ -23,6 +23,10 @@
 [ext_resource type="PackedScene" uid="uid://c12bxk2bmctsh" path="res://Scenes/Car/PlayerCar.tscn" id="20_jwe73"]
 [ext_resource type="PackedScene" uid="uid://cqu3oxtw5ie5y" path="res://Scenes/Car/CpuCar.tscn" id="21_whiey"]
 [ext_resource type="Texture2D" uid="uid://b7wmt1hcagsow" path="res://Assets/Images/CarRed.png" id="22_ycchi"]
+[ext_resource type="Texture2D" uid="uid://dr8u06xrl4yv6" path="res://Assets/Images/CarPurple.png" id="23_vjbwr"]
+[ext_resource type="Texture2D" uid="uid://dlry4iqrl31mt" path="res://Assets/Images/CarGreen.png" id="24_fvsc6"]
+[ext_resource type="PackedScene" uid="uid://ck2w055tovdb4" path="res://Scenes/Countdown/Countdown.tscn" id="26_fvsc6"]
+[ext_resource type="PackedScene" uid="uid://bdfybf4ya4l36" path="res://Scenes/Ui/GameUi/GameUi.tscn" id="27_3ogea"]
 
 [sub_resource type="Curve2D" id="Curve2D_bhunq"]
 _data = {
@@ -64,7 +68,6 @@ position = Vector2(638, 492)
 rotation = 0.36274984
 debug = false
 oil_container = NodePath("../../OilContainer")
-drop_time_var = Vector2(300, 500)
 
 [node name="TrackProcessor" parent="TrackPath" unique_id=1415822981 instance=ExtResource("5_jwe73")]
 position = Vector2(638, 492)
@@ -382,16 +385,45 @@ rotation = -2.4620855
 [node name="CarsHolder" type="Node" parent="." unique_id=1577156834]
 
 [node name="PlayerCar" parent="CarsHolder" unique_id=742517224 instance=ExtResource("20_jwe73")]
-position = Vector2(265, 504)
+position = Vector2(525, 486.99997)
+rotation = 0.15898906
+car_number = 1
 
 [node name="CpuCar" parent="CarsHolder" unique_id=637499860 instance=ExtResource("21_whiey")]
-position = Vector2(534, 442)
-debug = false
+position = Vector2(536.99994, 435.00003)
+rotation = 0.19754106
 car_texture = ExtResource("22_ycchi")
+car_name = "Daffy"
+car_number = 2
+
+[node name="CpuCar2" parent="CarsHolder" unique_id=1104992356 instance=ExtResource("21_whiey")]
+position = Vector2(601, 453.00003)
+rotation = 0.19754106
+max_top_speed_limit = 300.0
+min_top_speed_limit = 250.0
+car_texture = ExtResource("23_vjbwr")
+car_name = "Tweety"
+car_number = 3
+
+[node name="CpuCar3" parent="CarsHolder" unique_id=1815234400 instance=ExtResource("21_whiey")]
+position = Vector2(589, 502.00003)
+rotation = 0.19754106
+max_top_speed_limit = 320.0
+min_top_speed_limit = 270.0
+car_texture = ExtResource("24_fvsc6")
+car_name = "McKwacz"
+car_number = 4
 
 [node name="RaceController" parent="." unique_id=2085067703 instance=ExtResource("20_fqr31")]
+total_laps = 3
 
 [node name="WaypointsHolder" type="Node" parent="." unique_id=887740842]
+
+[node name="UiCanvas" type="CanvasLayer" parent="." unique_id=658984460]
+
+[node name="Countdown" parent="UiCanvas" unique_id=655398553 instance=ExtResource("26_fvsc6")]
+
+[node name="GameUi" parent="UiCanvas" unique_id=135968500 instance=ExtResource("27_3ogea")]
 
 [connection signal="area_entered" from="TrackCollision" to="." method="_on_track_collision_area_entered"]
 [connection signal="area_entered" from="StartLine" to="." method="_on_start_line_area_entered"]
