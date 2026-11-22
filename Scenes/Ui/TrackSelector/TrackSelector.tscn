@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://dy1xm1hbaa4tf"]
+
+[ext_resource type="Script" uid="uid://bi7bmmn4vx84n" path="res://Scenes/Ui/TrackSelector/TrackSelector.gd" id="1_hr2aa"]
+[ext_resource type="Texture2D" uid="uid://c1m5vk3rejca7" path="res://Assets/Images/RegularTrack.png" id="1_ljhih"]
+[ext_resource type="LabelSettings" uid="uid://d3biw4h8un7ej" path="res://Resources/UiLabel32.tres" id="2_ph2ia"]
+[ext_resource type="LabelSettings" uid="uid://c527eb6turhbg" path="res://Resources/UiLabel22.tres" id="3_hr2aa"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iyekk"]
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[node name="TrackSelector" type="PanelContainer" unique_id=153417586]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_iyekk")
+script = ExtResource("1_hr2aa")
+
+[node name="HighLight" type="ColorRect" parent="." unique_id=1311348222]
+layout_mode = 2
+color = Color(0.07450981, 0.12941177, 0.21176471, 1)
+
+[node name="MC" type="MarginContainer" parent="." unique_id=507935563]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="TextureRect" type="TextureRect" parent="MC" unique_id=148052449]
+layout_mode = 2
+texture = ExtResource("1_ljhih")
+expand_mode = 1
+
+[node name="TrackLabel" type="Label" parent="MC" unique_id=616683151]
+layout_mode = 2
+text = "cos tam  cos tam"
+label_settings = ExtResource("2_ph2ia")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BestLapLabel" type="Label" parent="MC" unique_id=206804988]
+layout_mode = 2
+size_flags_vertical = 8
+text = "Najlepszy 00.00s"
+label_settings = ExtResource("3_hr2aa")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="HighLight" to="." method="_on_high_light_mouse_entered"]
+[connection signal="mouse_exited" from="HighLight" to="." method="_on_high_light_mouse_exited"]

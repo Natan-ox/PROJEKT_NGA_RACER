@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="TrackInfo" format=3 uid="uid://bieo035ic3ibv"]
+
+[ext_resource type="Texture2D" uid="uid://ctr8ownolvwlc" path="res://Assets/Images/WaterTrack.png" id="1_j5smx"]
+[ext_resource type="Script" uid="uid://dlaevjdnkiaht" path="res://Classes/TrackInfo.gd" id="1_k3d0o"]
+[ext_resource type="PackedScene" uid="uid://5dlx1w3x8fxj" path="res://Scenes/Track/WaterTrack.tscn" id="3_ygwwy"]
+
+[resource]
+script = ExtResource("1_k3d0o")
+track_name = "Wodny tor"
+track_scene = ExtResource("3_ygwwy")
+preview_image = ExtResource("1_j5smx")
+metadata/_custom_type_script = "uid://dlaevjdnkiaht"

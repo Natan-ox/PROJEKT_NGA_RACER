@@ -3,6 +3,11 @@
 [ext_resource type="Script" uid="uid://nvv8viav4qbh" path="res://Scenes/Car/Car.gd" id="1_6tdsx"]
 [ext_resource type="Texture2D" uid="uid://pndhsqg7v7iu" path="res://Assets/Images/CarBlue.png" id="1_fnsqd"]
 [ext_resource type="Texture2D" uid="uid://blv5vu5ryjp8t" path="res://Assets/Images/Dot.png" id="3_a0hww"]
+[ext_resource type="AudioStream" uid="uid://dod4318pu05ns" path="res://Assets/Sounds/519073_8-bit-car-engine.wav" id="4_0xp4x"]
+[ext_resource type="AudioStream" uid="uid://wfbamkpxl5g4" path="res://Assets/Sounds/273478_spin-01.wav" id="5_vlo0y"]
+[ext_resource type="AudioStream" uid="uid://d2v8miyjgh6m7" path="res://Assets/Sounds/275903_crash02.wav" id="6_rylaw"]
+[ext_resource type="AudioStream" uid="uid://bwnh6jwknmsiu" path="res://Assets/Sounds/391650__jeckkech__beep.wav" id="7_5pvvf"]
+[ext_resource type="AudioStream" uid="uid://cio1nqbwe0xw0" path="res://Assets/Sounds/277214_8-bit-powerup-get-something-big.wav" id="8_128dd"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bhunq"]
 radius = 9.0
@@ -11,6 +16,12 @@ height = 34.0
 [sub_resource type="Curve" id="Curve_bhunq"]
 _data = [Vector2(0, 0.49668872), 0.0, 0.0, 0, 0, Vector2(0.63684213, 1), 0.0, 0.0, 0, 0, Vector2(0.98947376, 0.03973508), 0.0, 0.0, 0, 0]
 point_count = 3
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_q7tkq"]
+streams_count = 3
+stream_0/stream = ExtResource("5_vlo0y")
+stream_1/stream = ExtResource("6_rylaw")
+stream_2/stream = ExtResource("7_5pvvf")
 
 [node name="Car" type="Area2D" unique_id=742517224]
 collision_mask = 0
@@ -44,3 +55,13 @@ radial_accel_max = 80.0
 scale_amount_min = 0.01
 scale_amount_max = 0.03
 scale_amount_curve = SubResource("Curve_bhunq")
+
+[node name="EngineSound" type="AudioStreamPlayer2D" parent="." unique_id=717676011]
+stream = ExtResource("4_0xp4x")
+volume_db = -6.0
+
+[node name="CrashSound" type="AudioStreamPlayer2D" parent="." unique_id=1942138587]
+stream = SubResource("AudioStreamRandomizer_q7tkq")
+
+[node name="LapSound" type="AudioStreamPlayer2D" parent="." unique_id=415126954]
+stream = ExtResource("8_128dd")

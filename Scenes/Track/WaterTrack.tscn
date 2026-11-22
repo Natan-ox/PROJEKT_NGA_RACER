@@ -1,0 +1,191 @@
+[gd_scene format=3 uid="uid://5dlx1w3x8fxj"]
+
+[ext_resource type="PackedScene" uid="uid://b20017pyiu7g4" path="res://Scenes/Track/Track.tscn" id="1_8v4is"]
+[ext_resource type="Texture2D" uid="uid://2msta3ane5h5" path="res://Assets/Images/WaterBg.png" id="2_yojgs"]
+[ext_resource type="Texture2D" uid="uid://ctr8ownolvwlc" path="res://Assets/Images/WaterTrack.png" id="3_sqnih"]
+[ext_resource type="Texture2D" uid="uid://ba08jneyvm4y4" path="res://Assets/Images/Elementy/Woda/Boja_czerwona.png" id="4_0uwpc"]
+[ext_resource type="Texture2D" uid="uid://b5j8xupjnksas" path="res://Assets/Images/Elementy/Woda/Boja_zolta.png" id="5_nab5y"]
+[ext_resource type="Texture2D" uid="uid://co8pult5efwdr" path="res://Assets/Images/Elementy/Woda/Lilia_wodna.png" id="6_i5akx"]
+[ext_resource type="Texture2D" uid="uid://dgus84wl5dj2d" path="res://Assets/Images/Elementy/Woda/Lilia_wodna_mala.png" id="7_a2b8e"]
+[ext_resource type="Texture2D" uid="uid://dw2h5xqaxr88x" path="res://Assets/Images/Elementy/Woda/Lodka.png" id="8_ypstw"]
+[ext_resource type="Texture2D" uid="uid://c751pttaxh621" path="res://Assets/Images/Elementy/Woda/Lotos.png" id="9_a2b8e"]
+[ext_resource type="Texture2D" uid="uid://cte33hw6rqfw0" path="res://Assets/Images/Elementy/Woda/Skala_w_wodzie.png" id="10_ypstw"]
+[ext_resource type="Texture2D" uid="uid://belu7ruef2k7k" path="res://Assets/Images/Elementy/Woda/Trzciny.png" id="11_obof6"]
+
+[sub_resource type="Curve2D" id="Curve2D_fs6ej"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 473, 135, 48.59657, -17.715006, -48.59657, 17.715006, 195, 156, -21.975962, -48.963985, 21.975962, 48.963985, 188, 513, -9.210699, 18.665323, 9.210699, -18.665323, 318, 514, -22.949972, 40.755985, 22.949972, -40.755985, 334, 332, -35.21634, -34.622803, 35.21634, 34.622803, 801, 330, -29.083155, -48.867615, 29.083155, 48.867615, 834, 515, -45.504257, 34.227116, 45.504257, -34.227116, 954, 522, 57.572777, 14.442656, -57.572777, -14.442656, 960, 161, 0, 0, 0, 0, 512, 135, 0, 0, 0, 0, 473, 135)
+}
+point_count = 11
+
+[node name="WaterTrack" unique_id=1310042911 instance=ExtResource("1_8v4is")]
+
+[node name="Background" parent="." index="0" unique_id=2145213220]
+position = Vector2(564.00006, 323)
+scale = Vector2(1.0506537, 1.075)
+texture = ExtResource("2_yojgs")
+
+[node name="TrackImage" parent="." index="1" unique_id=117365448]
+position = Vector2(575, 330.00003)
+scale = Vector2(0.8076923, 0.7632242)
+texture = ExtResource("3_sqnih")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="TrackCollision" parent_id_path=PackedInt32Array(1269830718) index="0" unique_id=1148900301]
+polygon = PackedVector2Array(242, 201, 269, 195, 348, 193, 535, 187, 750, 191, 886, 197, 917, 203, 924, 222, 925, 262, 923, 329, 919, 454, 916, 475, 909, 484, 898, 487, 881, 477, 880, 416, 879, 370, 868, 340, 850, 309, 830, 291, 811, 278, 773, 265, 669, 261, 564, 259, 425, 261, 374, 265, 341, 277, 302, 309, 276, 345, 273, 383, 269, 480, 254, 485, 240, 484, 233, 477, 231, 451, 228, 403, 227, 346, 229, 299, 231, 247, 235, 210)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="TrackCollision" parent_id_path=PackedInt32Array(1269830718) index="1" unique_id=1468174583]
+polygon = PackedVector2Array(543, 80, 795, 88, 943, 97, 981, 119, 1011, 146, 1030, 190, 1032, 225, 1034, 275, 1033, 343, 1029, 410, 1028, 472, 1018, 522, 999, 547, 977, 569, 942, 585, 897, 590, 854, 585, 812, 562, 786, 531, 773, 497, 771, 453, 771, 417, 771, 391, 763, 373, 751, 367, 576, 362, 449, 364, 396, 368, 382, 377, 377, 405, 378, 460, 375, 506, 361, 534, 337, 560, 294, 586, 250, 591, 214, 587, 179, 572, 144, 543, 128, 510, 122, 469, 120, 412, 117, 368, 117, 322, 119, 282, 120, 240, 121, 206, 136, 154, 166, 122, 201, 101, 224, 93, 542, 79, 534, -155, -456, -78, -336, 867, 1550, 926, 1558, -209, 537, -149)
+
+[node name="TrackPath" parent="." index="3" unique_id=1895944163]
+curve = SubResource("Curve2D_fs6ej")
+
+[node name="OilDropper" parent="TrackPath" index="0" unique_id=1079592942]
+position = Vector2(473, 135)
+rotation = 3.127274
+
+[node name="TrackProcessor" parent="TrackPath" index="1" unique_id=1415822981]
+position = Vector2(473, 135)
+rotation = 3.127274
+
+[node name="Lodka" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="0" unique_id=1560321453]
+position = Vector2(774.0001, 35.99997)
+rotation = 2.622433
+scale = Vector2(0.38496113, 0.35671687)
+texture = ExtResource("8_ypstw")
+
+[node name="Lodka2" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="1" unique_id=1726907949]
+position = Vector2(604, 497)
+rotation = -0.8363918
+scale = Vector2(0.53125, 0.5869565)
+texture = ExtResource("8_ypstw")
+
+[node name="Lodka3" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="2" unique_id=64688588]
+position = Vector2(5.999977, 365)
+rotation = -2.4642932
+scale = Vector2(0.6735668, 0.6104237)
+texture = ExtResource("8_ypstw")
+
+[node name="Lodka4" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="3" unique_id=1048830771]
+position = Vector2(1116.4298, 268.19836)
+rotation = -1.4192156
+scale = Vector2(0.43946278, 0.48548496)
+texture = ExtResource("8_ypstw")
+
+[node name="BojaCzerwona" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="4" unique_id=53357277]
+position = Vector2(286, 235)
+texture = ExtResource("4_0uwpc")
+
+[node name="BojaZolta" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="5" unique_id=25335772]
+position = Vector2(643, 50)
+texture = ExtResource("5_nab5y")
+
+[node name="BojaZolta2" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="6" unique_id=908202757]
+position = Vector2(1087, 405)
+texture = ExtResource("5_nab5y")
+
+[node name="Lotos" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="7" unique_id=1912552763]
+position = Vector2(809, 246)
+scale = Vector2(0.46774194, 0.5483871)
+texture = ExtResource("9_a2b8e")
+
+[node name="Lotos2" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="8" unique_id=786038177]
+position = Vector2(414, 590)
+scale = Vector2(0.516129, 0.5483871)
+texture = ExtResource("9_a2b8e")
+
+[node name="SkalaWWodzie" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="9" unique_id=1954556911]
+position = Vector2(674.99994, 548.00006)
+scale = Vector2(0.57843137, 0.5609756)
+texture = ExtResource("10_ypstw")
+
+[node name="SkalaWWodzie" type="Sprite2D" parent="Elements/SkalaWWodzie" index="0" unique_id=456245973]
+position = Vector2(402.81372, -878.82635)
+scale = Vector2(0.57843137, 0.5609756)
+texture = ExtResource("10_ypstw")
+
+[node name="SkalaWWodzie" type="Sprite2D" parent="Elements/SkalaWWodzie/SkalaWWodzie" index="0" unique_id=1432592409]
+position = Vector2(-2501.6226, 559.2744)
+scale = Vector2(0.57843137, 0.5609756)
+texture = ExtResource("10_ypstw")
+
+[node name="Trzciny" type="Sprite2D" parent="Elements/SkalaWWodzie/SkalaWWodzie" index="1" unique_id=1975046771]
+position = Vector2(-597.7593, 1153.5032)
+texture = ExtResource("11_obof6")
+
+[node name="Trzciny" type="Sprite2D" parent="Elements/SkalaWWodzie/SkalaWWodzie/Trzciny" index="0" unique_id=498456982]
+position = Vector2(-1643.8381, 584.69556)
+texture = ExtResource("11_obof6")
+
+[node name="LiliaWodna" type="Sprite2D" parent="Elements/SkalaWWodzie/SkalaWWodzie/Trzciny" index="1" unique_id=40445831]
+position = Vector2(-2026.4039, -537.0302)
+texture = ExtResource("6_i5akx")
+
+[node name="LiliaWodnaMala" type="Sprite2D" parent="Elements/SkalaWWodzie/SkalaWWodzie/Trzciny" index="2" unique_id=18317273]
+position = Vector2(-179.32776, 60.37622)
+texture = ExtResource("7_a2b8e")
+
+[node name="SkalaWWodzie" type="Sprite2D" parent="Elements/SkalaWWodzie/SkalaWWodzie/Trzciny" index="3" unique_id=866296279]
+position = Vector2(-606.7257, 34.954712)
+texture = ExtResource("10_ypstw")
+
+[node name="BojaCzerwona2" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="10" unique_id=620724566]
+position = Vector2(491, 504)
+texture = ExtResource("4_0uwpc")
+
+[node name="BojaZolta3" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="11" unique_id=1676127030]
+position = Vector2(879, 245)
+texture = ExtResource("5_nab5y")
+
+[node name="LiliaWodna" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="12" unique_id=773231882]
+position = Vector2(61, 485)
+texture = ExtResource("6_i5akx")
+
+[node name="LiliaWodnaMala" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="13" unique_id=119292679]
+position = Vector2(1058, 85)
+texture = ExtResource("7_a2b8e")
+
+[node name="Lodka5" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="14" unique_id=1175503389]
+position = Vector2(1096, 552)
+scale = Vector2(0.59375, 0.5797101)
+texture = ExtResource("8_ypstw")
+
+[node name="Lodka" type="Sprite2D" parent="Elements/Lodka5" index="0" unique_id=50926317]
+position = Vector2(-1682.5264, -791.77515)
+rotation = 1.066042
+scale = Vector2(0.59375, 0.5797101)
+texture = ExtResource("8_ypstw")
+
+[node name="StartLine" parent="." index="6" unique_id=1550417162]
+position = Vector2(504.99997, 136)
+rotation = -1.5805473
+
+[node name="Sprite2D" parent="StartLine" index="0" unique_id=373003946]
+scale = Vector2(0.9, 0.5)
+
+[node name="Verification" parent="VerificationsHolder" parent_id_path=PackedInt32Array(1266259168) index="0" unique_id=1123757987]
+position = Vector2(327, 448)
+rotation = -0.0053999647
+
+[node name="Verification2" parent="VerificationsHolder" parent_id_path=PackedInt32Array(1266259168) index="1" unique_id=715387618]
+position = Vector2(834, 450)
+rotation = -3.1339586
+
+[node name="Verification3" parent="VerificationsHolder" parent_id_path=PackedInt32Array(1266259168) index="2" unique_id=1899397844]
+position = Vector2(960, 163.00003)
+rotation = -3.8857553
+
+[node name="PlayerCar" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="0" unique_id=742517224]
+position = Vector2(651.00006, 117)
+rotation = 3.1731577
+
+[node name="CpuCar" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="1" unique_id=637499860]
+position = Vector2(650.00006, 156.00003)
+rotation = 3.1533906
+
+[node name="CpuCar2" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="2" unique_id=1104992356]
+position = Vector2(584, 116.00001)
+rotation = 3.1649191
+
+[node name="CpuCar3" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="3" unique_id=1815234400]
+position = Vector2(584, 154)
+rotation = 3.137819

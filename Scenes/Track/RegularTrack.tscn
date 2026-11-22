@@ -1,0 +1,321 @@
+[gd_scene format=3 uid="uid://b38p40u3p8agd"]
+
+[ext_resource type="PackedScene" uid="uid://b20017pyiu7g4" path="res://Scenes/Track/Track.tscn" id="1_u6iie"]
+[ext_resource type="Texture2D" uid="uid://bv4p2obeldpqh" path="res://Assets/Images/GrassBg.png" id="2_xdkeq"]
+[ext_resource type="Texture2D" uid="uid://c1m5vk3rejca7" path="res://Assets/Images/RegularTrack.png" id="3_1t6ii"]
+[ext_resource type="Texture2D" uid="uid://dst78gd8253v" path="res://Assets/Images/Elementy/Metal/Bariera_betonowa.png" id="4_4uesb"]
+[ext_resource type="Texture2D" uid="uid://doikuqdfvmssx" path="res://Assets/Images/Elementy/Trawa/Balot_siana.png" id="5_v7xb8"]
+[ext_resource type="Texture2D" uid="uid://bq8tvjn4fe3g1" path="res://Assets/Images/Elementy/Trawa/Drzewo_jesienne.png" id="6_1rxpg"]
+[ext_resource type="Texture2D" uid="uid://ckan0jdidrbr7" path="res://Assets/Images/Elementy/Trawa/Drzewo_dab.png" id="7_mfcki"]
+[ext_resource type="Texture2D" uid="uid://yeeetsijipji" path="res://Assets/Images/Elementy/Trawa/Drzewo_jasne.png" id="8_1xd30"]
+[ext_resource type="Texture2D" uid="uid://ff4hdi6rp7qb" path="res://Assets/Images/Elementy/Trawa/Krzak_kwitnacy.png" id="9_c0f7o"]
+[ext_resource type="Texture2D" uid="uid://csso4542bohhm" path="res://Assets/Images/Elementy/Trawa/Sosna.png" id="10_nrb4y"]
+[ext_resource type="Texture2D" uid="uid://bcrduo8ddweco" path="res://Assets/Images/Elementy/Trawa/Krzak.png" id="11_t2dq3"]
+[ext_resource type="Texture2D" uid="uid://bsn0j8mj3sdp0" path="res://Assets/Images/Elementy/Trawa/Klomb_kwiatow.png" id="12_gcuoy"]
+[ext_resource type="Texture2D" uid="uid://bpfk5erjcwev1" path="res://Assets/Images/Elementy/Trawa/Namiot_czerwony.png" id="13_wdxdu"]
+[ext_resource type="Texture2D" uid="uid://b5ggj6j3x4elx" path="res://Assets/Images/Elementy/Trawa/Namiot_niebieski.png" id="14_47dke"]
+[ext_resource type="Texture2D" uid="uid://cuubryw3f32g8" path="res://Assets/Images/Elementy/Trawa/Trybuna.png" id="15_23lxx"]
+
+[sub_resource type="Curve2D" id="Curve2D_iied4"]
+_data = {
+"points": PackedVector2Array(-74.51056, -28.280144, 74.51056, 28.280144, 638, 492, -8.437406, 14.13218, 8.437406, -14.13218, 767, 468, -28.185944, 40.761284, 28.185944, -40.761284, 794, 341, 0, 0, -4.3038273, -2.9119644, 897, 289, 0.948555, 63.13927, -0.5279579, -129.73311, 957, 231, 0, 0, -45.213707, -9.463333, 718, 108, 41.39875, -14.570717, -36.674107, 14.897592, 507, 213, 51.61818, -1.9117844, -93.35881, 14.975645, 348, 150, 0, 0, 0, 0, 174, 250, -77.10865, -75.70667, 57.48099, 41.007782, 188, 443, 10.164322, -6.3088894, 0, 0, 426, 458, -130.42107, -46.034706, 122.22491, 49.44977, 638, 492)
+}
+point_count = 12
+
+[node name="RegularTrack" unique_id=1310042911 instance=ExtResource("1_u6iie")]
+
+[node name="Background" parent="." index="0" unique_id=2145213220]
+scale = Vector2(0.983, 0.924)
+texture = ExtResource("2_xdkeq")
+
+[node name="TrackImage" parent="." index="1" unique_id=117365448]
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("3_1t6ii")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="TrackCollision" parent_id_path=PackedInt32Array(1269830718) index="0" unique_id=578354800]
+rotation = 0.0032226734
+polygon = PackedVector2Array(347.57504, 177.8808, 308.65582, 203.00636, 263, 244, 236, 275, 214, 307, 199, 338, 194, 357, 192, 368, 191.25906, 390.38568, 199.3235, 410.35977, 205.33958, 415.34042, 214, 418, 230.35233, 419.25986, 251.35222, 419.19217, 302.33264, 413.02783, 369.29358, 400.81198, 425.27075, 393.63153, 485.26724, 392.43817, 530.27985, 396.29312, 612.3471, 417.02878, 703.44006, 445.73538, 721.4561, 450.67734, 726.4432, 446.66125, 714.4078, 435.69998, 682.2759, 394.8033, 665.0762, 332.8584, 674, 282, 695.8214, 253.75891, 720.76324, 235.67844, 759.73083, 225.55283, 801.7274, 224.41747, 847.7433, 229.2692, 890.76556, 236.13058, 920.7622, 235.0339, 903.7139, 220.08878, 867.64, 197.20491, 791.5212, 160.45003, 745.4667, 143.59834, 729.44415, 136.64996, 722.4571, 140.67249, 693.5475, 168.76581, 651.6863, 211.90092, 593.89606, 277.08752, 575.95416, 295.14545, 562.99286, 307.18726, 534.04785, 324.28064, 512.06085, 328.3515, 491.06094, 328.4192, 468.03528, 320.49335, 452.00635, 311.54495, 431.94202, 291.6095, 414.8809, 272.66437, 389.76175, 235.74515)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="TrackCollision" parent_id_path=PackedInt32Array(1269830718) index="1" unique_id=289113857]
+polygon = PackedVector2Array(506, 183, 490, 163, 478, 146, 466, 129, 453, 110, 445, 96, 434, 81, 417, 61, 391, 45, 368, 41, 339, 44, 306, 58, 248, 90, 201, 127, 161, 165, 143, 186, 125, 211, 97, 257, 75, 311, 67, 360, 66, 394, 72, 427, 81, 457, 92, 478, 107, 498, 130, 517, 160, 533, 199, 543, 255, 544, 326, 535, 406, 522, 462, 517, 507, 520, 561, 533, 601, 546, 641, 559, 695, 579, 757, 600, 811, 615, 862, 622, 892, 619, 914, 611, 929, 603, 942, 591, 959, 565, 966, 536, 964, 505, 960, 487, 953, 470, 937, 449, 918, 431, 892, 410, 839, 375, 824, 361, 834, 354, 854, 358, 890, 365, 910, 367, 942, 369, 964, 369, 998, 364, 1024, 356, 1054, 337, 1071, 314, 1081, 285, 1084, 255, 1078, 222, 1059, 190, 1034, 161, 977, 119, 912, 83, 832, 46, 781, 27, 763, 20, 737, 14, 710, 14, 689, 19, 667, 29, 622, 63, 585, 98, 542, 146, 507, 184, 512, -119, 1189, -119, 1188, 745, -99, 741, -94, 112, 434, -168)
+
+[node name="TrackPath" parent="." index="3" unique_id=1895944163]
+curve = SubResource("Curve2D_iied4")
+
+[node name="BarieraBetonowa" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="0" unique_id=1289913238]
+position = Vector2(478, 379)
+scale = Vector2(0.78571427, 0.44444445)
+texture = ExtResource("4_4uesb")
+
+[node name="BarieraBetonowa" type="Sprite2D" parent="Elements/BarieraBetonowa" index="0" unique_id=652495412]
+position = Vector2(36.90911, -85.50001)
+scale = Vector2(0.8980517, 0.8125)
+texture = ExtResource("4_4uesb")
+
+[node name="BalotSiana" type="Sprite2D" parent="Elements/BarieraBetonowa" index="1" unique_id=2017327310]
+position = Vector2(185.47467, 9.748131)
+rotation = -1.5812683
+scale = Vector2(0.5228006, 0.43906212)
+skew = 0.029670598
+texture = ExtResource("5_v7xb8")
+
+[node name="BalotSiana" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana" index="0" unique_id=620512657]
+position = Vector2(307.33502, -1047.8215)
+rotation = -1.5812683
+scale = Vector2(0.9076529, 0.9498981)
+skew = 0.029670598
+texture = ExtResource("5_v7xb8")
+
+[node name="BalotSiana2" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana" index="1" unique_id=789542440]
+position = Vector2(-57.795303, 63.84572)
+rotation = -1.5812683
+scale = Vector2(0.84148276, 1.2589827)
+skew = 0.029670598
+texture = ExtResource("5_v7xb8")
+
+[node name="BalotSiana" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana2" index="0" unique_id=786204477]
+position = Vector2(-1258.6309, -80.75134)
+rotation = -1.5812683
+scale = Vector2(0.9076529, 0.9498981)
+skew = 0.029670598
+texture = ExtResource("5_v7xb8")
+
+[node name="BalotSiana3" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana" index="2" unique_id=639678171]
+position = Vector2(534.0392, -868.1383)
+rotation = -1.5812683
+scale = Vector2(0.9542404, 1.3094231)
+skew = 0.029670598
+texture = ExtResource("5_v7xb8")
+
+[node name="BalotSiana" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3" index="0" unique_id=1170506533]
+position = Vector2(-2011.1348, -593.5193)
+rotation = -1.5812683
+scale = Vector2(0.9076529, 0.9498981)
+skew = 0.029670598
+texture = ExtResource("5_v7xb8")
+
+[node name="DrzewoJesienne" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="0" unique_id=386151430]
+position = Vector2(-1664.9604, 663.69446)
+scale = Vector2(2.288721, 2.3216763)
+texture = ExtResource("6_1rxpg")
+
+[node name="DrzewoJesienne2" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="1" unique_id=150310242]
+position = Vector2(-1608.9547, 1028.5961)
+scale = Vector2(1.6936518, 1.7984095)
+texture = ExtResource("6_1rxpg")
+
+[node name="DrzewoDab" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="2" unique_id=728309590]
+position = Vector2(-1238.6128, 1505.8805)
+scale = Vector2(2.0172992, 1.8813214)
+texture = ExtResource("7_mfcki")
+
+[node name="DrzewoJasne" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="3" unique_id=1467897806]
+position = Vector2(-1583.7294, 2062.3262)
+scale = Vector2(3.2480168, 3.0305965)
+texture = ExtResource("8_1xd30")
+
+[node name="KrzakKwitnacy" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="4" unique_id=1885386548]
+position = Vector2(-723.67267, 2927.8208)
+scale = Vector2(1.4857501, 1.4883695)
+texture = ExtResource("9_c0f7o")
+
+[node name="KrzakKwitnacy2" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="5" unique_id=1119204881]
+position = Vector2(-678.0148, 2949.884)
+texture = ExtResource("9_c0f7o")
+
+[node name="KrzakKwitnacy3" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="6" unique_id=1166345990]
+position = Vector2(-723.6337, 3010.636)
+scale = Vector2(1.759841, 1.6159563)
+texture = ExtResource("9_c0f7o")
+
+[node name="Sosna" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="7" unique_id=1790843222]
+position = Vector2(400.38846, -73.133766)
+scale = Vector2(2.3117387, 2.1357152)
+texture = ExtResource("10_nrb4y")
+
+[node name="Sosna2" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="8" unique_id=1611031339]
+position = Vector2(740.7759, 512.9258)
+texture = ExtResource("10_nrb4y")
+
+[node name="Sosna3" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="9" unique_id=1968367675]
+position = Vector2(688.2207, -156.00131)
+scale = Vector2(2.3723807, 2.3330326)
+texture = ExtResource("10_nrb4y")
+
+[node name="Sosna4" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="10" unique_id=1230879609]
+position = Vector2(142.97905, -79.83902)
+scale = Vector2(1.854877, 1.7160273)
+texture = ExtResource("10_nrb4y")
+
+[node name="Sosna5" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="11" unique_id=940927951]
+position = Vector2(743.36755, 173.69592)
+scale = Vector2(1.541804, 1.4690996)
+texture = ExtResource("10_nrb4y")
+
+[node name="DrzewoJesienne3" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="12" unique_id=1186733728]
+position = Vector2(-1130.3252, -292.5658)
+scale = Vector2(1.8337224, 1.73312)
+texture = ExtResource("6_1rxpg")
+
+[node name="DrzewoJesienne4" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="13" unique_id=1553113482]
+position = Vector2(-850.4898, -554.6604)
+scale = Vector2(4.63109, 4.37212)
+texture = ExtResource("6_1rxpg")
+
+[node name="Krzak" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="14" unique_id=289797622]
+position = Vector2(-415.02344, -378.1282)
+scale = Vector2(2.2255337, 2.135049)
+texture = ExtResource("11_t2dq3")
+
+[node name="Krzak" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana/Krzak" index="0" unique_id=363243222]
+position = Vector2(58.79919, -61.38394)
+scale = Vector2(1.4453467, 1.3362612)
+texture = ExtResource("11_t2dq3")
+
+[node name="KlombKwiatow" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="15" unique_id=188023744]
+position = Vector2(570.1463, 2377.1523)
+scale = Vector2(1.0847455, 2.192304)
+texture = ExtResource("12_gcuoy")
+
+[node name="DrzewoJesienne5" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="16" unique_id=1373332785]
+position = Vector2(612.0885, 1178.438)
+scale = Vector2(2.5089045, 2.6383324)
+texture = ExtResource("6_1rxpg")
+
+[node name="BarieraBetonowa" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana" index="17" unique_id=401600182]
+position = Vector2(567.65344, 99.880905)
+rotation = 0.6161012
+scale = Vector2(1.3793483, 1)
+skew = 0.20071286
+texture = ExtResource("4_4uesb")
+
+[node name="BalotSiana2" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3" index="1" unique_id=627906939]
+position = Vector2(-57.795303, 63.84572)
+rotation = -1.5812683
+scale = Vector2(0.84148276, 1.2589827)
+skew = 0.029670598
+texture = ExtResource("5_v7xb8")
+
+[node name="BalotSiana" type="Sprite2D" parent="Elements/BarieraBetonowa/BalotSiana/BalotSiana3/BalotSiana2" index="0" unique_id=1826973409]
+position = Vector2(641.048, -1491.193)
+rotation = -1.5812683
+scale = Vector2(0.9076529, 0.9498981)
+skew = 0.029670598
+texture = ExtResource("5_v7xb8")
+
+[node name="NamiotCzerwony" type="Sprite2D" parent="Elements/BarieraBetonowa" index="2" unique_id=993784735]
+position = Vector2(182, -153)
+scale = Vector2(0.68625325, 1.0762196)
+texture = ExtResource("13_wdxdu")
+
+[node name="NamiotNiebieski" type="Sprite2D" parent="Elements/BarieraBetonowa" index="3" unique_id=158003522]
+position = Vector2(124.72727, -24.749996)
+scale = Vector2(0.6302658, 1.0731698)
+texture = ExtResource("14_47dke")
+
+[node name="Trybuna" type="Sprite2D" parent="Elements/BarieraBetonowa" index="4" unique_id=1443519750]
+position = Vector2(612.1818, -783)
+rotation = 0.7400196
+scale = Vector2(0.9672037, 1.8299633)
+skew = -0.44680429
+texture = ExtResource("15_23lxx")
+
+[node name="Krzak" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="1" unique_id=731191784]
+position = Vector2(433.00003, 351)
+scale = Vector2(0.46774194, 0.4516129)
+texture = ExtResource("11_t2dq3")
+
+[node name="Krzak" type="Sprite2D" parent="Elements/Krzak" index="0" unique_id=1741121459]
+position = Vector2(49.172314, 13.285746)
+scale = Vector2(0.8200771, 0.7258062)
+texture = ExtResource("11_t2dq3")
+
+[node name="KlombKwiatow" type="Sprite2D" parent="Elements/Krzak" index="1" unique_id=345534856]
+position = Vector2(-726.8965, 445.07144)
+scale = Vector2(0.83705425, 1.0448713)
+texture = ExtResource("12_gcuoy")
+
+[node name="DrzewoJasne" type="Sprite2D" parent="Elements/Krzak" index="2" unique_id=553084422]
+position = Vector2(-908.62067, 57.57142)
+scale = Vector2(1.6052022, 1.568966)
+texture = ExtResource("8_1xd30")
+
+[node name="DrzewoJasne2" type="Sprite2D" parent="Elements/Krzak" index="3" unique_id=1713460599]
+position = Vector2(-930.00006, 259.07138)
+scale = Vector2(2.3299246, 2.3134239)
+texture = ExtResource("8_1xd30")
+
+[node name="DrzewoDab2" type="Sprite2D" parent="Elements/Krzak" index="4" unique_id=265047156]
+position = Vector2(-874.4138, 535.8572)
+scale = Vector2(2.0601122, 1.9608138)
+texture = ExtResource("7_mfcki")
+
+[node name="NamiotNiebieski" type="Sprite2D" parent="Elements/Krzak" index="5" unique_id=905030127]
+position = Vector2(-246.05182, -121.214294)
+scale = Vector2(1.3082424, 1.2560976)
+texture = ExtResource("14_47dke")
+
+[node name="NamiotCzerwony" type="Sprite2D" parent="Elements/Krzak" index="6" unique_id=454406459]
+position = Vector2(-333.51733, -2.214264)
+scale = Vector2(1.2560983, 1.3641105)
+texture = ExtResource("13_wdxdu")
+
+[node name="DrzewoDab2" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="2" unique_id=770493680]
+position = Vector2(156, 616)
+texture = ExtResource("7_mfcki")
+
+[node name="DrzewoJasne" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="3" unique_id=1058796184]
+position = Vector2(368.5, 616.5)
+scale = Vector2(0.8898305, 0.8362069)
+texture = ExtResource("8_1xd30")
+
+[node name="DrzewoJesienne" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="4" unique_id=587390930]
+position = Vector2(502, 595)
+scale = Vector2(0.93846154, 0.9140625)
+texture = ExtResource("6_1rxpg")
+
+[node name="DrzewoJesienne2" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="5" unique_id=1041480475]
+position = Vector2(549, 649)
+scale = Vector2(0.7846154, 0.7265625)
+texture = ExtResource("6_1rxpg")
+
+[node name="KrzakKwitnacy" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="6" unique_id=880788592]
+position = Vector2(33, 253.00003)
+scale = Vector2(0.6617647, 0.640625)
+texture = ExtResource("9_c0f7o")
+
+[node name="Sosna2" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="7" unique_id=1910218947]
+position = Vector2(1092, 431.99997)
+scale = Vector2(0.62711865, 0.6101695)
+texture = ExtResource("10_nrb4y")
+
+[node name="Sosna" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="8" unique_id=777138013]
+position = Vector2(1105, 523)
+texture = ExtResource("10_nrb4y")
+
+[node name="KrzakKwitnacy2" type="Sprite2D" parent="Elements/Sosna" index="0" unique_id=481346542]
+position = Vector2(-396, -324)
+scale = Vector2(0.5882353, 0.5625)
+texture = ExtResource("9_c0f7o")
+
+[node name="KrzakKwitnacy2" type="Sprite2D" parent="Elements/Sosna/KrzakKwitnacy2" index="0" unique_id=2070147870]
+position = Vector2(40.80005, 16)
+scale = Vector2(0.5882353, 0.5625)
+texture = ExtResource("9_c0f7o")
+
+[node name="KrzakKwitnacy2" type="Sprite2D" parent="Elements/Sosna/KrzakKwitnacy2/KrzakKwitnacy2" index="0" unique_id=394507590]
+position = Vector2(2.889923, -56.88887)
+scale = Vector2(1.1816152, 1.025078)
+texture = ExtResource("9_c0f7o")
+
+[node name="BarieraBetonowa2" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="9" unique_id=1974436924]
+position = Vector2(190.99998, 115)
+rotation = -0.67893314
+scale = Vector2(0.9, 0.5833333)
+texture = ExtResource("4_4uesb")
+
+[node name="BarieraBetonowa3" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="10" unique_id=482652593]
+position = Vector2(96.99999, 508.99994)
+rotation = 0.80110615
+scale = Vector2(0.6633067, 0.49341038)
+texture = ExtResource("4_4uesb")

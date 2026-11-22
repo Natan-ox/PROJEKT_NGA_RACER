@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://hq8durw7dklv"]
+
+[ext_resource type="AudioStream" uid="uid://c58agys6x8rgl" path="res://Assets/Sounds/8_Bit_Nostalgia.mp3" id="1_5n163"]
+[ext_resource type="Script" uid="uid://clql82rvlq1es" path="res://Scenes/Ui/Main/Main.gd" id="1_rc6ju"]
+[ext_resource type="PackedScene" uid="uid://dy1xm1hbaa4tf" path="res://Scenes/Ui/TrackSelector/TrackSelector.tscn" id="2_ckqhe"]
+[ext_resource type="Resource" uid="uid://cx5lbcd8ryt4s" path="res://Resources/RegularTrack.tres" id="3_6mjsa"]
+[ext_resource type="Resource" uid="uid://d3xr3smxn22mb" path="res://Resources/SandTrack.tres" id="4_rc6ju"]
+[ext_resource type="Resource" uid="uid://dp4y7mv021pp6" path="res://Resources/DirtTrack.tres" id="5_imu5v"]
+[ext_resource type="Resource" uid="uid://bieo035ic3ibv" path="res://Resources/WaterTrack.tres" id="6_a0fht"]
+
+[node name="Main" type="Control" unique_id=1526768679]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rc6ju")
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1941197543]
+stream = ExtResource("1_5n163")
+volume_db = -12.0
+autoplay = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=651641442]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.040122412, 0.08010215, 0.09239977, 1)
+
+[node name="MC" type="MarginContainer" parent="." unique_id=2119588992]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="GridContainer" type="GridContainer" parent="MC" unique_id=1112195822]
+layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 2
+
+[node name="TrackSelector" parent="MC/GridContainer" unique_id=153417586 instance=ExtResource("2_ckqhe")]
+layout_mode = 2
+track_info = ExtResource("3_6mjsa")
+
+[node name="TrackSelector2" parent="MC/GridContainer" unique_id=1291130072 instance=ExtResource("2_ckqhe")]
+layout_mode = 2
+track_info = ExtResource("4_rc6ju")
+
+[node name="TrackSelector3" parent="MC/GridContainer" unique_id=1687776728 instance=ExtResource("2_ckqhe")]
+layout_mode = 2
+track_info = ExtResource("5_imu5v")
+
+[node name="TrackSelector4" parent="MC/GridContainer" unique_id=37960312 instance=ExtResource("2_ckqhe")]
+layout_mode = 2
+track_info = ExtResource("6_a0fht")

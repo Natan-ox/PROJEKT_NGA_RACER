@@ -1,0 +1,269 @@
+[gd_scene format=3 uid="uid://b65qny4rtopwd"]
+
+[ext_resource type="PackedScene" uid="uid://b20017pyiu7g4" path="res://Scenes/Track/Track.tscn" id="1_xhmxg"]
+[ext_resource type="Texture2D" uid="uid://85sbn5s7jqgp" path="res://Assets/Images/SandBg.png" id="2_n7prn"]
+[ext_resource type="Texture2D" uid="uid://6lr23nelhmox" path="res://Assets/Images/SandTrack.png" id="3_ouu7v"]
+[ext_resource type="Texture2D" uid="uid://caq7psbn5gjub" path="res://Assets/Images/Elementy/Piasek/Kaktus_beczkowy.png" id="4_nd5le"]
+[ext_resource type="Texture2D" uid="uid://cxkx7hwpwuwkr" path="res://Assets/Images/Elementy/Piasek/Kaktus_saguaro.png" id="5_yq16h"]
+[ext_resource type="Texture2D" uid="uid://bviidwq265o7d" path="res://Assets/Images/Elementy/Piasek/Kolumna_przewrocona.png" id="6_ef24n"]
+[ext_resource type="Texture2D" uid="uid://cpus44hepkd7y" path="res://Assets/Images/Elementy/Piasek/Opuncja.png" id="7_ycwud"]
+[ext_resource type="Texture2D" uid="uid://cj1ilwygt3qnf" path="res://Assets/Images/Elementy/Piasek/Piramida_duza.png" id="8_mag1b"]
+[ext_resource type="Texture2D" uid="uid://cwuh4im16uil4" path="res://Assets/Images/Elementy/Piasek/Piramida_mala.png" id="9_18esh"]
+[ext_resource type="Texture2D" uid="uid://cqh0lx80g2uau" path="res://Assets/Images/Elementy/Piasek/Przewrotka_kolczak.png" id="10_nbavk"]
+[ext_resource type="Texture2D" uid="uid://dn3nmme7wk20b" path="res://Assets/Images/Elementy/Piasek/Skala_mala.png" id="11_o1nvk"]
+[ext_resource type="Texture2D" uid="uid://b5u0qwq78y8pk" path="res://Assets/Images/Elementy/Piasek/Skala_piaskowiec.png" id="12_60lla"]
+
+[sub_resource type="Curve2D" id="Curve2D_n7prn"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 350, 550, -64.809494, 25.235556, 64.809494, -25.235556, 691, 555, -28.93167, 36.51508, 28.93167, -36.51508, 599, 368, 0, 0, 0, 0, 755, 359, -67.475586, -2.7156544, 67.475586, 2.7156544, 906, 423, -6.372615, 57.034904, 6.372615, -57.034904, 1061, 282, 43.728886, 64.92738, -43.728886, -64.92738, 1034, 185, 87.304825, 26.446352, -87.304825, -26.446352, 907, 102, 0, 0, 0, 0, 770, 101, 67.000946, 2.5719557, -67.000946, -2.5719557, 621, 175, 80.42239, -21.730618, -80.42239, 21.730618, 376, 84, 43.77987, -52.287308, -43.77987, 52.287308, 207, 198, 21.598694, -53.45314, -21.598694, 53.45314, 119, 317, -20.698765, -39.09207, 20.698765, 39.09207, 242, 406, -61.806656, -31.338585, 61.806656, 31.338585, 197, 512, 0, 0, 0, 0, 350, 550)
+}
+point_count = 16
+
+[node name="SandTrack" unique_id=1310042911 instance=ExtResource("1_xhmxg")]
+
+[node name="Background" parent="." index="0" unique_id=2145213220]
+position = Vector2(587, 317)
+scale = Vector2(0.7786458, 0.7089843)
+texture = ExtResource("2_n7prn")
+
+[node name="TrackImage" parent="." index="1" unique_id=117365448]
+scale = Vector2(0.8384616, 0.816121)
+texture = ExtResource("3_ouu7v")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="TrackCollision" parent_id_path=PackedInt32Array(1269830718) index="0" unique_id=1999696492]
+polygon = PackedVector2Array(617, 514, 267, 485, 280, 470, 292, 458, 300, 413, 288, 380, 266, 356, 235, 337, 182, 310, 214, 272, 259, 224, 302, 178, 344, 149, 382, 140, 427, 140, 470, 156, 520, 192, 568, 218, 625, 231, 652, 227, 683, 216, 731, 187, 777, 160, 809, 148, 835, 143, 857, 143, 893, 150, 921, 160, 948, 177, 976, 202, 991, 232, 995, 256, 993, 280, 986, 303, 978, 320, 959, 342, 935, 362, 908, 373, 884, 362, 850, 342, 805, 316, 768, 302, 681, 287, 615, 293, 571, 313, 537, 359, 547, 418, 564, 450, 584, 474, 608, 503)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="TrackCollision" parent_id_path=PackedInt32Array(1269830718) index="1" unique_id=108314219]
+polygon = PackedVector2Array(291, 601, 481, 613, 580, 621, 626, 622, 672, 619, 704, 611, 729, 597, 744, 580, 751, 561, 754, 541, 751, 510, 671, 399, 730, 407, 795, 440, 866, 477, 912, 482, 942, 477, 971, 468, 1016, 441, 1040, 418, 1063, 395, 1082, 362, 1099, 327, 1107, 283, 1105, 229, 1088, 172, 1071, 144, 1037, 106, 999, 75, 959, 56, 924, 44, 884, 35, 826, 33, 782, 40, 731, 58, 622, 124, 562, 84, 524, 59, 485, 42, 461, 35, 430, 30, 394, 29, 351, 33, 324, 41, 272, 61, 228, 95, 179, 145, 100, 233, 85, 252, 73, 273, 62, 302, 61, 330, 67, 350, 84, 381, 134, 411, 174, 426, 152, 448, 140, 464, 132, 486, 133, 509, 136, 524, 145, 547, 175, 572, 221, 589, 290, 601, 226, 822, -359, 671, 99, -238, 1553, -82, 1233, 996, 239, 825)
+
+[node name="TrackPath" parent="." index="3" unique_id=1895944163]
+curve = SubResource("Curve2D_n7prn")
+
+[node name="OilDropper" parent="TrackPath" index="0" unique_id=1079592942]
+position = Vector2(350, 550)
+rotation = 0.10903927
+
+[node name="TrackProcessor" parent="TrackPath" index="1" unique_id=1415822981]
+position = Vector2(350, 550)
+rotation = 0.10903927
+
+[node name="KaktusBeczkowy" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="0" unique_id=1920543238]
+position = Vector2(96, 516)
+texture = ExtResource("4_nd5le")
+
+[node name="KaktusBeczkowy" type="Sprite2D" parent="Elements/KaktusBeczkowy" index="0" unique_id=377689151]
+position = Vector2(15, 24.99997)
+scale = Vector2(0.53333336, 0.51666665)
+texture = ExtResource("4_nd5le")
+
+[node name="KaktusBeczkowy2" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="1" unique_id=1968743509]
+position = Vector2(316, 223)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_nd5le")
+
+[node name="KaktusBeczkowy" type="Sprite2D" parent="Elements/KaktusBeczkowy2" index="0" unique_id=1271937671]
+position = Vector2(32.857147, 29.99997)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_nd5le")
+
+[node name="KaktusBeczkowy2" type="Sprite2D" parent="Elements/KaktusBeczkowy2" index="1" unique_id=971571755]
+position = Vector2(-28.571434, 21.428574)
+scale = Vector2(0.42143127, 0.46904677)
+texture = ExtResource("4_nd5le")
+
+[node name="KaktusBeczkowy" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2" index="0" unique_id=836129259]
+position = Vector2(32.857147, 29.99997)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_nd5le")
+
+[node name="KaktusBeczkowy2" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2" index="1" unique_id=1513353813]
+position = Vector2(107.008064, 487.02127)
+scale = Vector2(2.7607074, 2.5284336)
+texture = ExtResource("4_nd5le")
+
+[node name="KaktusBeczkowy" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2" index="0" unique_id=259093162]
+position = Vector2(32.857147, 29.99997)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_nd5le")
+
+[node name="KaktusBeczkowy2" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2" index="1" unique_id=985348776]
+position = Vector2(702.8765, -95.04713)
+scale = Vector2(0.818586, 0.80305094)
+texture = ExtResource("4_nd5le")
+
+[node name="KaktusBeczkowy" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2" index="0" unique_id=613545041]
+position = Vector2(32.857147, 29.99997)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_nd5le")
+
+[node name="KaktusSaguaro" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2" index="2" unique_id=842171609]
+position = Vector2(190.8519, 100.09422)
+texture = ExtResource("5_yq16h")
+
+[node name="KolumnaPrzewrocona" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2" index="3" unique_id=1036617902]
+position = Vector2(553.07556, 248.2571)
+rotation = -0.8100564
+texture = ExtResource("6_ef24n")
+
+[node name="KolumnaPrzewrocona2" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2" index="4" unique_id=1211491086]
+position = Vector2(319.77896, -132.38898)
+rotation = -0.5324482
+texture = ExtResource("6_ef24n")
+
+[node name="KolumnaPrzewrocona3" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2" index="5" unique_id=741973313]
+position = Vector2(-344.50238, -72.16017)
+rotation = -1.818654
+texture = ExtResource("6_ef24n")
+
+[node name="KolumnaPrzewrocona4" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2" index="6" unique_id=193800903]
+position = Vector2(316.09537, -414.2599)
+rotation = -2.574733
+texture = ExtResource("6_ef24n")
+
+[node name="Opuncja" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2" index="7" unique_id=268252271]
+position = Vector2(212.95361, -14.340515)
+scale = Vector2(0.66509753, 0.70511794)
+texture = ExtResource("7_ycwud")
+
+[node name="Opuncja" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="0" unique_id=476226330]
+position = Vector2(702.8766, -237.18712)
+scale = Vector2(0.66509753, 0.70511794)
+texture = ExtResource("7_ycwud")
+
+[node name="Opuncja2" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="1" unique_id=213971501]
+position = Vector2(-487.38632, -150.33333)
+scale = Vector2(0.66509753, 0.70511794)
+texture = ExtResource("7_ycwud")
+
+[node name="Opuncja" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja/Opuncja2" index="0" unique_id=1049166889]
+position = Vector2(702.8766, -237.18712)
+scale = Vector2(0.66509753, 0.70511794)
+texture = ExtResource("7_ycwud")
+
+[node name="PiramidaDuza" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="2" unique_id=573058679]
+position = Vector2(792.0031, 288.70825)
+texture = ExtResource("8_mag1b")
+
+[node name="PiramidaMala" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="3" unique_id=11753215]
+position = Vector2(952.61914, 208.41666)
+texture = ExtResource("9_18esh")
+
+[node name="PiramidaMala2" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="4" unique_id=479829818]
+position = Vector2(-249.2316, -85.41667)
+texture = ExtResource("9_18esh")
+
+[node name="PiramidaDuza2" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="5" unique_id=902059086]
+position = Vector2(-86.769455, -177.66663)
+texture = ExtResource("8_mag1b")
+
+[node name="PrzewrotkaKolczak" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="6" unique_id=1616334965]
+position = Vector2(-206.7699, 153.75)
+texture = ExtResource("10_nbavk")
+
+[node name="PrzewrotkaKolczak2" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="7" unique_id=672911078]
+position = Vector2(513.2328, 181.08331)
+texture = ExtResource("10_nbavk")
+
+[node name="PrzewrotkaKolczak3" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="8" unique_id=2031643204]
+position = Vector2(675.6949, -358.74994)
+texture = ExtResource("10_nbavk")
+
+[node name="PrzewrotkaKolczak4" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="9" unique_id=1746186804]
+position = Vector2(326.7705, -575.70825)
+texture = ExtResource("10_nbavk")
+
+[node name="PrzewrotkaKolczak5" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="10" unique_id=1521863368]
+position = Vector2(-677.5409, -428.79156)
+texture = ExtResource("10_nbavk")
+
+[node name="SkalaMala" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="11" unique_id=58994688]
+position = Vector2(865.8494, -179.37497)
+texture = ExtResource("11_o1nvk")
+
+[node name="SkalaMala2" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="12" unique_id=1244497279]
+position = Vector2(25.846375, 116.166626)
+texture = ExtResource("11_o1nvk")
+
+[node name="SkalaPiaskowiec" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="13" unique_id=544663253]
+position = Vector2(-140.3081, 85.416626)
+texture = ExtResource("12_60lla")
+
+[node name="SkalaPiaskowiec2" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="14" unique_id=2043373067]
+position = Vector2(-768.00275, 119.583336)
+texture = ExtResource("12_60lla")
+
+[node name="SkalaMala3" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="15" unique_id=601838707]
+position = Vector2(-756.9257, 155.45828)
+texture = ExtResource("11_o1nvk")
+
+[node name="SkalaPiaskowiec3" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="16" unique_id=1594758331]
+position = Vector2(-749.54114, 386.08325)
+rotation = 0.5621581
+texture = ExtResource("12_60lla")
+
+[node name="SkalaMala4" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="17" unique_id=1500861935]
+position = Vector2(-718.1564, 374.12494)
+rotation = -2.457292
+texture = ExtResource("11_o1nvk")
+
+[node name="PiramidaDuza3" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja" index="18" unique_id=1419678400]
+position = Vector2(588.92535, -269.91663)
+scale = Vector2(0.48484972, 0.4486531)
+texture = ExtResource("8_mag1b")
+
+[node name="PiramidaDuza3" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja/PiramidaDuza3" index="0" unique_id=283174162]
+position = Vector2(350.30798, -72.34616)
+scale = Vector2(0.48484972, 0.4486531)
+texture = ExtResource("8_mag1b")
+
+[node name="PiramidaDuza3" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja/PiramidaDuza3/PiramidaDuza3" index="0" unique_id=1486573175]
+position = Vector2(251.30724, 220.66048)
+scale = Vector2(1.4278809, 1.5430803)
+texture = ExtResource("8_mag1b")
+
+[node name="Opuncja" type="Sprite2D" parent="Elements/KaktusBeczkowy2/KaktusBeczkowy2/KaktusBeczkowy2/Opuncja/PiramidaDuza3/PiramidaDuza3" index="1" unique_id=297406315]
+position = Vector2(-1433.6772, 429.3078)
+scale = Vector2(1.5634766, 1.7419895)
+texture = ExtResource("7_ycwud")
+
+[node name="StartLine" parent="." index="6" unique_id=1550417162]
+position = Vector2(303.00003, 542)
+rotation = -1.4342332
+
+[node name="Sprite2D" parent="StartLine" index="0" unique_id=373003946]
+position = Vector2(-2.6620786, -4.6812005)
+scale = Vector2(0.9, 0.5)
+
+[node name="Verification" parent="VerificationsHolder" parent_id_path=PackedInt32Array(1266259168) index="0" unique_id=1123757987]
+position = Vector2(773.00006, 361)
+rotation = -1.2439656
+
+[node name="Verification2" parent="VerificationsHolder" parent_id_path=PackedInt32Array(1266259168) index="1" unique_id=715387618]
+position = Vector2(618, 176)
+rotation = -1.5281042
+
+[node name="Verification3" parent="VerificationsHolder" parent_id_path=PackedInt32Array(1266259168) index="2" unique_id=1899397844]
+position = Vector2(158, 363)
+rotation = -3.8936625
+
+[node name="PlayerCar" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="0" unique_id=742517224]
+position = Vector2(210, 548)
+
+[node name="CpuCar" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="1" unique_id=637499860]
+position = Vector2(217.00002, 512)
+
+[node name="CpuCar2" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="2" unique_id=1104992356]
+position = Vector2(269.00003, 520)
+max_top_speed_limit = 320.0
+min_top_speed_limit = 270.0
+
+[node name="CpuCar3" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="3" unique_id=1815234400]
+position = Vector2(260, 557)
+max_top_speed_limit = 330.0
+min_top_speed_limit = 290.0
+
+[node name="Countdown" parent="UiCanvas" parent_id_path=PackedInt32Array(658984460) index="0" unique_id=655398553]
+offset_left = 2.0
+offset_top = 1.0
+offset_right = 2.0
+offset_bottom = 1.0

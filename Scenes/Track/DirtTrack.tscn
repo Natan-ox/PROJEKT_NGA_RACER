@@ -1,0 +1,446 @@
+[gd_scene format=3 uid="uid://uvdtelm6cfqx"]
+
+[ext_resource type="PackedScene" uid="uid://b20017pyiu7g4" path="res://Scenes/Track/Track.tscn" id="1_40o81"]
+[ext_resource type="Texture2D" uid="uid://kigupso6340n" path="res://Assets/Images/DirtBg.png" id="2_ifg3n"]
+[ext_resource type="Texture2D" uid="uid://cqdxhppnl6ti2" path="res://Assets/Images/DirtTrack.png" id="3_ltk2q"]
+[ext_resource type="Texture2D" uid="uid://dlcicyesx1hcs" path="res://Assets/Images/Elementy/Dzungla/Drzewo_dzungla.png" id="4_6hc86"]
+[ext_resource type="Texture2D" uid="uid://snojbudrgkua" path="res://Assets/Images/Elementy/Dzungla/Grzyby.png" id="5_wcsbg"]
+[ext_resource type="Texture2D" uid="uid://cfgaup4g706q2" path="res://Assets/Images/Elementy/Dzungla/Hibiskus.png" id="6_mcsac"]
+[ext_resource type="Texture2D" uid="uid://dsns7st7gcuba" path="res://Assets/Images/Elementy/Dzungla/Kloda.png" id="7_6t0x1"]
+[ext_resource type="Texture2D" uid="uid://c867cfqavles2" path="res://Assets/Images/Elementy/Dzungla/Krzak_dzungla.png" id="8_31kay"]
+[ext_resource type="Texture2D" uid="uid://bqx67yp1fe0rm" path="res://Assets/Images/Elementy/Dzungla/Palma_duza.png" id="9_suaiw"]
+[ext_resource type="Texture2D" uid="uid://cqhmkb7q2geet" path="res://Assets/Images/Elementy/Dzungla/Palma_mala.png" id="10_4tjyr"]
+[ext_resource type="Texture2D" uid="uid://dp5mogg6y1dhb" path="res://Assets/Images/Elementy/Dzungla/Paproc.png" id="11_5kjpi"]
+[ext_resource type="Texture2D" uid="uid://brg0o0tygtfnu" path="res://Assets/Images/Elementy/Dzungla/Monstera.png" id="12_g1o2v"]
+[ext_resource type="Texture2D" uid="uid://gsc11afgb8nt" path="res://Assets/Images/Elementy/Dzungla/Skala_mchem.png" id="13_bof3k"]
+
+[sub_resource type="Curve2D" id="Curve2D_ltk2q"]
+_data = {
+"points": PackedVector2Array(48.72536, -70.79893, -48.72536, 70.79893, 202, 175, -7.473341, -73.80647, 7.473341, 73.80647, 124, 394, -62.092125, -33.86843, 62.092125, 33.86843, 183, 537, 0, 0, 0, 0, 675, 562, -66.58332, 14.419317, 66.58332, -14.419317, 802, 551, 0, 0, 0, 0, 898, 508, -14.843415, 30.535025, 14.843415, -30.535025, 1003, 408, -2.120488, 28.838634, 2.120488, -28.838634, 1044, 302, 19.508488, 40.28927, -19.508488, -40.28927, 1034, 206, 27.120409, 0.07895556, -27.120409, -0.07895556, 912, 142, 60.733284, -9.482979, -60.733284, 9.482979, 841, 147, 0, 0, 0, 0, 749, 225, 68.3463, -13.318767, -68.3463, 13.318767, 735, 377, 0, 0, 0, 0, 592, 377, -11.566297, 35.049385, 11.566297, -35.049385, 467, 306, 21.426504, 35.662926, -21.426504, -35.662926, 550, 161, 34.50017, 4.251206, -34.50017, -4.251206, 414, 96, 46.295635, -20.377993, -46.295635, 20.377993, 249, 133, 0, 0, 0, 0, 202, 175)
+}
+point_count = 19
+
+[node name="DirtTrack" unique_id=1310042911 instance=ExtResource("1_40o81")]
+
+[node name="Background" parent="." index="0" unique_id=2145213220]
+position = Vector2(576, 334)
+scale = Vector2(0.82812506, 0.7734375)
+texture = ExtResource("2_ifg3n")
+
+[node name="TrackImage" parent="." index="1" unique_id=117365448]
+scale = Vector2(0.8707692, 0.83879095)
+texture = ExtResource("3_ltk2q")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="TrackCollision" parent_id_path=PackedInt32Array(1269830718) index="0" unique_id=154686040]
+polygon = PackedVector2Array(417, 263, 415, 299, 420, 332, 429, 355, 475, 393, 524, 414, 593, 436, 667, 443, 712, 439, 748, 429, 781, 414, 806, 394, 822, 370, 829, 349, 827, 294, 816, 252, 816, 222, 840, 206, 884, 195, 906, 197, 932, 200, 962, 214, 984, 242, 991, 280, 980, 332, 930, 408, 841, 474, 758, 507, 670, 506, 471, 499, 283, 500, 230, 492, 211, 477, 198, 462, 188, 422, 190, 374, 191, 339, 202, 303, 220, 253, 260, 204, 292, 182, 319, 172, 378, 164, 419, 169, 478, 183, 453, 213)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="TrackCollision" parent_id_path=PackedInt32Array(1269830718) index="1" unique_id=934122355]
+polygon = PackedVector2Array(614, 316, 537, 294, 589, 230, 603, 174, 580, 118, 541, 84, 482, 64, 419, 50, 315, 54, 267, 67, 231, 85, 189, 110, 151, 149, 108, 215, 70, 315, 68, 411, 81, 490, 112, 545, 150, 584, 196, 604, 258, 615, 297, 620, 344, 619, 529, 616, 630, 621, 724, 622, 830, 603, 890, 578, 939, 549, 1015, 486, 1075, 410, 1104, 323, 1108, 257, 1092, 193, 1060, 148, 1019, 114, 962, 89, 897, 79, 834, 88, 785, 107, 735, 141, 702, 187, 699, 227, 705, 322, 660, 324, 614, 318, 732, -56, 1385, -52, 1251, 808, -304, 783, -79, -178, 636, -81)
+
+[node name="TrackPath" parent="." index="3" unique_id=1895944163]
+curve = SubResource("Curve2D_ltk2q")
+
+[node name="OilDropper" parent="TrackPath" index="0" unique_id=1079592942]
+position = Vector2(202, 175)
+rotation = 2.1735737
+
+[node name="TrackProcessor" parent="TrackPath" index="1" unique_id=1415822981]
+position = Vector2(202, 175)
+rotation = 2.1735737
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="0" unique_id=169908154]
+position = Vector2(1068, 615)
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements/DrzewoDzungla" index="0" unique_id=1572577200]
+position = Vector2(91, -132)
+scale = Vector2(0.7909091, 0.73660713)
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements/DrzewoDzungla/DrzewoDzungla" index="0" unique_id=719317006]
+position = Vector2(24.022926, -142.54544)
+scale = Vector2(0.7909091, 0.73660713)
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla" index="0" unique_id=1784523198]
+position = Vector2(45.223747, -237.96631)
+scale = Vector2(1.3328301, 1.429681)
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla" index="0" unique_id=1072115174]
+position = Vector2(-51.922012, -167.4316)
+scale = Vector2(0.7909091, 0.73660713)
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla" index="0" unique_id=1132968335]
+position = Vector2(-121.32094, -110.2538)
+scale = Vector2(0.7909091, 0.73660713)
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla" index="0" unique_id=22843893]
+position = Vector2(-157.58699, -22.897694)
+scale = Vector2(0.75279343, 0.7925607)
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla2" type="Sprite2D" parent="Elements/DrzewoDzungla" index="1" unique_id=1418860860]
+position = Vector2(-818.2894, -666.75366)
+rotation = 3.5999076
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements/DrzewoDzungla/DrzewoDzungla2" index="0" unique_id=23871279]
+position = Vector2(91, -132)
+scale = Vector2(0.7909091, 0.73660713)
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements/DrzewoDzungla/DrzewoDzungla2/DrzewoDzungla" index="0" unique_id=1655101635]
+position = Vector2(24.022926, -142.54544)
+scale = Vector2(0.7909091, 0.73660713)
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements/DrzewoDzungla/DrzewoDzungla2/DrzewoDzungla/DrzewoDzungla" index="0" unique_id=117371480]
+position = Vector2(-20.632591, -249.01659)
+scale = Vector2(1.3328301, 1.429681)
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements/DrzewoDzungla/DrzewoDzungla2/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla" index="0" unique_id=2070474880]
+position = Vector2(-51.922012, -167.4316)
+scale = Vector2(0.7909091, 0.73660713)
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements/DrzewoDzungla/DrzewoDzungla2/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla" index="0" unique_id=2008852019]
+position = Vector2(-134.15144, -125.34377)
+rotation = 1.3162613
+scale = Vector2(0.7909091, 0.73660713)
+texture = ExtResource("4_6hc86")
+
+[node name="DrzewoDzungla" type="Sprite2D" parent="Elements/DrzewoDzungla/DrzewoDzungla2/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla/DrzewoDzungla" index="0" unique_id=1340216731]
+position = Vector2(-157.58699, -22.897694)
+scale = Vector2(0.75279343, 0.7925607)
+texture = ExtResource("4_6hc86")
+
+[node name="Grzyby" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="1" unique_id=1218327610]
+position = Vector2(906.5, 270)
+scale = Vector2(0.38372093, 0.36956483)
+texture = ExtResource("5_wcsbg")
+
+[node name="Grzyby" type="Sprite2D" parent="Elements/Grzyby" index="0" unique_id=1868890717]
+position = Vector2(-1692.6361, 506.00058)
+scale = Vector2(1.1416496, 1.1195627)
+texture = ExtResource("5_wcsbg")
+
+[node name="Hibiskus" type="Sprite2D" parent="Elements/Grzyby" index="1" unique_id=913514579]
+position = Vector2(-1549.303, -37.882385)
+texture = ExtResource("6_mcsac")
+
+[node name="Hibiskus2" type="Sprite2D" parent="Elements/Grzyby" index="2" unique_id=1801680514]
+position = Vector2(-45.605957, 289.52972)
+texture = ExtResource("6_mcsac")
+
+[node name="Hibiskus3" type="Sprite2D" parent="Elements/Grzyby" index="3" unique_id=665619653]
+position = Vector2(-1262.6362, 473.5299)
+texture = ExtResource("6_mcsac")
+
+[node name="Hibiskus4" type="Sprite2D" parent="Elements/Grzyby" index="4" unique_id=2032466718]
+position = Vector2(397.42432, 581.76526)
+texture = ExtResource("6_mcsac")
+
+[node name="Kloda" type="Sprite2D" parent="Elements/Grzyby" index="5" unique_id=1536452627]
+position = Vector2(-2083.5454, 863.17737)
+rotation = 0.86686087
+scale = Vector2(2.526937, 2.205885)
+texture = ExtResource("7_6t0x1")
+
+[node name="Kloda" type="Sprite2D" parent="Elements/Grzyby/Kloda" index="0" unique_id=97806910]
+position = Vector2(-357.76202, -375.8593)
+rotation = 1.4142116
+scale = Vector2(1.4329185, 1.162008)
+texture = ExtResource("7_6t0x1")
+
+[node name="Kloda" type="Sprite2D" parent="Elements/Grzyby/Kloda/Kloda" index="0" unique_id=1318409598]
+position = Vector2(-519.4477, -638.3396)
+rotation = 1.5495784
+scale = Vector2(0.80335706, 0.5652159)
+texture = ExtResource("7_6t0x1")
+
+[node name="Kloda" type="Sprite2D" parent="Elements/Grzyby/Kloda/Kloda/Kloda" index="0" unique_id=618120817]
+position = Vector2(-219.36618, -617.16986)
+rotation = 1.753915
+scale = Vector2(1.0460916, 0.85680175)
+texture = ExtResource("7_6t0x1")
+
+[node name="SkalaMchem" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="2" unique_id=2035769262]
+position = Vector2(335, 384)
+scale = Vector2(0.74418604, 0.6888889)
+texture = ExtResource("13_bof3k")
+
+[node name="SkalaMchem" type="Sprite2D" parent="Elements/SkalaMchem" index="0" unique_id=1077970397]
+position = Vector2(90.03128, 37.741974)
+scale = Vector2(0.74418604, 0.6888889)
+texture = ExtResource("13_bof3k")
+
+[node name="SkalaMchem" type="Sprite2D" parent="Elements/SkalaMchem/SkalaMchem" index="0" unique_id=854970004]
+position = Vector2(861.3017, -162.25293)
+scale = Vector2(0.74418604, 0.6888889)
+texture = ExtResource("13_bof3k")
+
+[node name="SkalaMchem" type="Sprite2D" parent="Elements/SkalaMchem/SkalaMchem/SkalaMchem" index="0" unique_id=2007434778]
+position = Vector2(555.6367, 97.88193)
+scale = Vector2(0.74418604, 0.6888889)
+texture = ExtResource("13_bof3k")
+
+[node name="SkalaMchem" type="Sprite2D" parent="Elements/SkalaMchem/SkalaMchem/SkalaMchem/SkalaMchem" index="0" unique_id=480319836]
+position = Vector2(-1639.9926, -417.37933)
+scale = Vector2(0.74418604, 0.6888889)
+texture = ExtResource("13_bof3k")
+
+[node name="SkalaMchem" type="Sprite2D" parent="Elements/SkalaMchem/SkalaMchem/SkalaMchem/SkalaMchem/SkalaMchem" index="0" unique_id=108988462]
+position = Vector2(-1143.4912, 212.70007)
+scale = Vector2(2.8683536, 3.1374793)
+texture = ExtResource("13_bof3k")
+
+[node name="Monstera" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="3" unique_id=630500353]
+position = Vector2(414, 683)
+scale = Vector2(0.7246377, 0.6956522)
+texture = ExtResource("12_g1o2v")
+
+[node name="Monstera" type="Sprite2D" parent="Elements/Monstera" index="0" unique_id=1103213014]
+position = Vector2(340.86, -692.875)
+scale = Vector2(0.7246377, 0.6956522)
+texture = ExtResource("12_g1o2v")
+
+[node name="Monstera" type="Sprite2D" parent="Elements/Monstera/Monstera" index="0" unique_id=48674377]
+position = Vector2(-763.6643, 214.90622)
+scale = Vector2(0.7246377, 0.6956522)
+texture = ExtResource("12_g1o2v")
+
+[node name="Monstera" type="Sprite2D" parent="Elements/Monstera/Monstera/Monstera" index="0" unique_id=956847100]
+position = Vector2(1742.4115, 888.16724)
+scale = Vector2(0.7246377, 0.6956522)
+texture = ExtResource("12_g1o2v")
+
+[node name="Monstera" type="Sprite2D" parent="Elements/Monstera/Monstera/Monstera/Monstera" index="0" unique_id=1411336893]
+position = Vector2(-2560.478, 290.36237)
+scale = Vector2(0.7246377, 0.6956522)
+texture = ExtResource("12_g1o2v")
+
+[node name="Monstera" type="Sprite2D" parent="Elements/Monstera/Monstera/Monstera/Monstera/Monstera" index="0" unique_id=924098529]
+position = Vector2(2417.3672, -3867.0498)
+scale = Vector2(0.7246377, 0.6956522)
+texture = ExtResource("12_g1o2v")
+
+[node name="PalmaDuza" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="4" unique_id=135291940]
+position = Vector2(622, 701)
+texture = ExtResource("9_suaiw")
+
+[node name="PalmaDuza" type="Sprite2D" parent="Elements/PalmaDuza" index="0" unique_id=1418316461]
+position = Vector2(121, 44)
+texture = ExtResource("9_suaiw")
+
+[node name="PalmaDuza" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza" index="0" unique_id=1365934126]
+position = Vector2(-218, -34)
+texture = ExtResource("9_suaiw")
+
+[node name="PalmaDuza" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza" index="0" unique_id=1408672107]
+position = Vector2(-231, -8)
+texture = ExtResource("9_suaiw")
+
+[node name="PalmaDuza" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="0" unique_id=532178074]
+position = Vector2(575, -21)
+texture = ExtResource("9_suaiw")
+
+[node name="PalmaDuza" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="0" unique_id=308875482]
+position = Vector2(-669, 23)
+texture = ExtResource("9_suaiw")
+
+[node name="PalmaDuza" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="0" unique_id=868197347]
+position = Vector2(-172, -23)
+texture = ExtResource("9_suaiw")
+
+[node name="PalmaDuza" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="0" unique_id=1945872932]
+position = Vector2(946, 104)
+texture = ExtResource("9_suaiw")
+
+[node name="PalmaDuza" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="0" unique_id=1975576425]
+position = Vector2(-128, -379)
+scale = Vector2(0.63529414, 0.5531915)
+texture = ExtResource("9_suaiw")
+
+[node name="PalmaMala" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="1" unique_id=647081761]
+position = Vector2(-375, -320)
+rotation = -0.25119606
+texture = ExtResource("10_4tjyr")
+
+[node name="PalmaMala2" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="2" unique_id=464399422]
+position = Vector2(-702, -396)
+texture = ExtResource("10_4tjyr")
+
+[node name="PalmaMala3" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="3" unique_id=1692297443]
+position = Vector2(-57, -489)
+texture = ExtResource("10_4tjyr")
+
+[node name="PalmaDuza2" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="4" unique_id=136960472]
+position = Vector2(-91, -776)
+texture = ExtResource("9_suaiw")
+
+[node name="PalmaDuza" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza2" index="0" unique_id=334807354]
+position = Vector2(-348, 7)
+scale = Vector2(0.63529414, 0.5531915)
+texture = ExtResource("9_suaiw")
+
+[node name="PalmaMala" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza2" index="1" unique_id=815998428]
+position = Vector2(-120, 41.00003)
+rotation = -0.25119606
+texture = ExtResource("10_4tjyr")
+
+[node name="PalmaMala2" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza2" index="2" unique_id=491929242]
+position = Vector2(-195, 43)
+texture = ExtResource("10_4tjyr")
+
+[node name="PalmaMala3" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza2" index="3" unique_id=1602857418]
+position = Vector2(-233, 141)
+texture = ExtResource("10_4tjyr")
+
+[node name="PalmaMala4" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="5" unique_id=1892730196]
+position = Vector2(-345.41016, -715)
+texture = ExtResource("10_4tjyr")
+
+[node name="PalmaMala" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="1" unique_id=1114093016]
+position = Vector2(775, -24)
+texture = ExtResource("10_4tjyr")
+
+[node name="PalmaMala2" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="2" unique_id=1187578359]
+position = Vector2(376, 77)
+texture = ExtResource("10_4tjyr")
+
+[node name="PalmaMala3" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="3" unique_id=1690765204]
+position = Vector2(941, -7)
+texture = ExtResource("10_4tjyr")
+
+[node name="PalmaMala4" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="4" unique_id=848118005]
+position = Vector2(434, -13)
+texture = ExtResource("10_4tjyr")
+
+[node name="Paproc" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza" index="5" unique_id=1208617005]
+position = Vector2(-73, -74)
+texture = ExtResource("11_5kjpi")
+
+[node name="Paproc" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/Paproc" index="0" unique_id=2126054248]
+position = Vector2(69, 186)
+texture = ExtResource("11_5kjpi")
+
+[node name="Paproc" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/Paproc/Paproc" index="0" unique_id=2041778372]
+position = Vector2(-85, -319)
+texture = ExtResource("11_5kjpi")
+
+[node name="Paproc" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/Paproc/Paproc/Paproc" index="0" unique_id=750455473]
+position = Vector2(488, -503)
+texture = ExtResource("11_5kjpi")
+
+[node name="Paproc" type="Sprite2D" parent="Elements/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/PalmaDuza/Paproc/Paproc/Paproc/Paproc" index="0" unique_id=1473759858]
+position = Vector2(563, 660)
+scale = Vector2(0.75, 0.64166665)
+texture = ExtResource("11_5kjpi")
+
+[node name="KrzakDzungla" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="5" unique_id=1042916254]
+position = Vector2(652.5, 287)
+scale = Vector2(0.7375, 0.7368421)
+texture = ExtResource("8_31kay")
+
+[node name="KrzakDzungla" type="Sprite2D" parent="Elements/KrzakDzungla" index="0" unique_id=123100789]
+position = Vector2(-418.30505, 249.71428)
+scale = Vector2(0.7375, 0.7368421)
+texture = ExtResource("8_31kay")
+
+[node name="KrzakDzungla" type="Sprite2D" parent="Elements/KrzakDzungla/KrzakDzungla" index="0" unique_id=1362261328]
+position = Vector2(696.81134, 302.06125)
+scale = Vector2(0.7375, 0.7368421)
+texture = ExtResource("8_31kay")
+
+[node name="KrzakDzungla" type="Sprite2D" parent="Elements/KrzakDzungla/KrzakDzungla/KrzakDzungla" index="0" unique_id=439714804]
+position = Vector2(-800.2379, -1107.3386)
+scale = Vector2(0.7375, 0.7368421)
+texture = ExtResource("8_31kay")
+
+[node name="KrzakDzungla" type="Sprite2D" parent="Elements/KrzakDzungla/KrzakDzungla/KrzakDzungla/KrzakDzungla" index="0" unique_id=686616064]
+position = Vector2(-1179.7155, 695.4343)
+scale = Vector2(0.7375, 0.7368421)
+texture = ExtResource("8_31kay")
+
+[node name="KrzakDzungla" type="Sprite2D" parent="Elements/KrzakDzungla/KrzakDzungla/KrzakDzungla/KrzakDzungla/KrzakDzungla" index="0" unique_id=416673705]
+position = Vector2(3034.2253, -1215.4352)
+scale = Vector2(2.8323417, 2.7309592)
+texture = ExtResource("8_31kay")
+
+[node name="KrzakDzungla2" type="Sprite2D" parent="Elements/KrzakDzungla/KrzakDzungla/KrzakDzungla" index="1" unique_id=1643901300]
+position = Vector2(672.91016, 329.6888)
+scale = Vector2(0.7375, 0.7368421)
+texture = ExtResource("8_31kay")
+
+[node name="KrzakDzungla" type="Sprite2D" parent="Elements/KrzakDzungla/KrzakDzungla/KrzakDzungla/KrzakDzungla2" index="0" unique_id=544801824]
+position = Vector2(-800.2379, -1107.3386)
+scale = Vector2(0.7375, 0.7368421)
+texture = ExtResource("8_31kay")
+
+[node name="KrzakDzungla" type="Sprite2D" parent="Elements/KrzakDzungla/KrzakDzungla/KrzakDzungla/KrzakDzungla2/KrzakDzungla" index="0" unique_id=1899507166]
+position = Vector2(-1146.7151, 923.207)
+scale = Vector2(0.7375, 0.7368421)
+texture = ExtResource("8_31kay")
+
+[node name="KrzakDzungla" type="Sprite2D" parent="Elements/KrzakDzungla/KrzakDzungla/KrzakDzungla/KrzakDzungla2/KrzakDzungla/KrzakDzungla" index="0" unique_id=1516157078]
+position = Vector2(3517.5815, -1168.4093)
+scale = Vector2(2.8323417, 2.7309592)
+texture = ExtResource("8_31kay")
+
+[node name="Grzyby2" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="6" unique_id=2101691209]
+position = Vector2(361, 237)
+rotation = -1.2552296
+scale = Vector2(0.55813956, 0.54347825)
+texture = ExtResource("5_wcsbg")
+
+[node name="Grzyby" type="Sprite2D" parent="Elements/Grzyby2" index="0" unique_id=1899276877]
+position = Vector2(379.82956, 246.21579)
+rotation = 1.4634966
+scale = Vector2(0.55813956, 0.54347825)
+texture = ExtResource("5_wcsbg")
+
+[node name="Grzyby" type="Sprite2D" parent="Elements/Grzyby2/Grzyby" index="0" unique_id=1123285033]
+position = Vector2(399.8668, 496.75104)
+rotation = -3.7165112
+scale = Vector2(1.3915058, 1.1853209)
+texture = ExtResource("5_wcsbg")
+
+[node name="PalmaDuza2" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="7" unique_id=249119141]
+position = Vector2(347, 304.5)
+scale = Vector2(0.7176471, 0.62234044)
+texture = ExtResource("9_suaiw")
+
+[node name="StartLine" parent="." index="6" unique_id=1550417162]
+position = Vector2(219.00002, 161)
+rotation = 0.92638713
+
+[node name="Verification" parent="VerificationsHolder" parent_id_path=PackedInt32Array(1266259168) index="0" unique_id=1123757987]
+position = Vector2(1045, 255.99994)
+
+[node name="Verification2" parent="VerificationsHolder" parent_id_path=PackedInt32Array(1266259168) index="1" unique_id=715387618]
+position = Vector2(509.99997, 238.99997)
+rotation = 0.4947564
+
+[node name="Verification3" parent="VerificationsHolder" parent_id_path=PackedInt32Array(1266259168) index="2" unique_id=1899397844]
+position = Vector2(292, 561)
+rotation = -1.5675809
+
+[node name="PlayerCar" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="0" unique_id=742517224]
+position = Vector2(287, 95.99998)
+rotation = 2.6486619
+
+[node name="CpuCar" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="1" unique_id=637499860]
+position = Vector2(308.99997, 129)
+rotation = 2.6173232
+
+[node name="CpuCar2" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="2" unique_id=1104992356]
+position = Vector2(237, 119.99999)
+rotation = 2.4603112
+
+[node name="CpuCar3" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="3" unique_id=1815234400]
+position = Vector2(263, 152)
+rotation = 2.4307714

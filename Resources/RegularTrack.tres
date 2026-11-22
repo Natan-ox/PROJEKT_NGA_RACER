@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="TrackInfo" format=3 uid="uid://cx5lbcd8ryt4s"]
+
+[ext_resource type="Texture2D" uid="uid://c1m5vk3rejca7" path="res://Assets/Images/RegularTrack.png" id="1_cgynw"]
+[ext_resource type="Script" uid="uid://dlaevjdnkiaht" path="res://Classes/TrackInfo.gd" id="1_ltole"]
+[ext_resource type="PackedScene" uid="uid://b38p40u3p8agd" path="res://Scenes/Track/RegularTrack.tscn" id="3_vwcyv"]
+
+[resource]
+script = ExtResource("1_ltole")
+track_name = "Klasyczny tor"
+track_scene = ExtResource("3_vwcyv")
+preview_image = ExtResource("1_cgynw")
+metadata/_custom_type_script = "uid://dlaevjdnkiaht"

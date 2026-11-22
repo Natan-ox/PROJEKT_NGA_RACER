@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="TrackInfo" format=3 uid="uid://dp4y7mv021pp6"]
+
+[ext_resource type="Texture2D" uid="uid://cqdxhppnl6ti2" path="res://Assets/Images/DirtTrack.png" id="1_asuu7"]
+[ext_resource type="Script" uid="uid://dlaevjdnkiaht" path="res://Classes/TrackInfo.gd" id="1_nxsl6"]
+[ext_resource type="PackedScene" uid="uid://uvdtelm6cfqx" path="res://Scenes/Track/DirtTrack.tscn" id="3_sj055"]
+
+[resource]
+script = ExtResource("1_nxsl6")
+track_name = "Tor w dżungli"
+track_scene = ExtResource("3_sj055")
+preview_image = ExtResource("1_asuu7")
+metadata/_custom_type_script = "uid://dlaevjdnkiaht"
