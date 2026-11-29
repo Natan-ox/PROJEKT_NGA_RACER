@@ -118,7 +118,7 @@ total_laps = 3
 
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=708021080]
 stream = ExtResource("14_cc6kv")
-volume_db = -12.0
+volume_db = -80.0
 autoplay = true
 parameters/looping = true
 

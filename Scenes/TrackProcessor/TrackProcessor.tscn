@@ -2,6 +2,13 @@
 
 [ext_resource type="Script" uid="uid://dfjdyn12oldmc" path="res://Scenes/TrackProcessor/TrackProcessor.gd" id="1_gdbed"]
 
+[sub_resource type="Curve" id="Curve_jmydh"]
+_data = [Vector2(0, 0), 0.0, 0.3968557, 0, 0, Vector2(0.382199, 0.9101124), 0.32191008, 0.32191008, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
 [node name="TrackProcessor" type="PathFollow2D" unique_id=1415822981]
 loop = false
 script = ExtResource("1_gdbed")
+interval = null
+grid_space = null
+radius_curve = SubResource("Curve_jmydh")
