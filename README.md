@@ -28,9 +28,9 @@ Gra oferuje zręcznościowy model jazdy, łączący dynamiczne sterowanie z fizy
 
 ---
 
-<br><br>
-  <center><div><img src="przyklad.png" alt="nga_racer_logo_transparent" width="80%" /></div></center>
-<br><br>
+<p align="center">
+  <img src="przyklad.png" alt="NGA RACER" width="80%" />
+</p>
 
 ##  Plan realizacji projektu
 
