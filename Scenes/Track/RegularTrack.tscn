@@ -42,6 +42,9 @@ polygon = PackedVector2Array(506, 183, 490, 163, 478, 146, 466, 129, 453, 110, 4
 [node name="TrackPath" parent="." index="3" unique_id=1895944163]
 curve = SubResource("Curve2D_iied4")
 
+[node name="TrackProcessor" parent="TrackPath" index="1" unique_id=1415822981]
+max_path_devation = 50.0
+
 [node name="BarieraBetonowa" type="Sprite2D" parent="Elements" parent_id_path=PackedInt32Array(1942584083) index="0" unique_id=1289913238]
 position = Vector2(478, 379)
 scale = Vector2(0.78571427, 0.44444445)
@@ -319,3 +322,6 @@ position = Vector2(96.99999, 508.99994)
 rotation = 0.80110615
 scale = Vector2(0.6633067, 0.49341038)
 texture = ExtResource("4_4uesb")
+
+[node name="CpuCar" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="1" unique_id=637499860]
+skill = 0.2

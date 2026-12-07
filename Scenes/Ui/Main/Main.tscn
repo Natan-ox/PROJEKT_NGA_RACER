@@ -7,6 +7,7 @@
 [ext_resource type="Resource" uid="uid://d3xr3smxn22mb" path="res://Resources/SandTrack.tres" id="4_rc6ju"]
 [ext_resource type="Resource" uid="uid://dp4y7mv021pp6" path="res://Resources/DirtTrack.tres" id="5_imu5v"]
 [ext_resource type="Resource" uid="uid://bieo035ic3ibv" path="res://Resources/WaterTrack.tres" id="6_a0fht"]
+[ext_resource type="Texture2D" uid="uid://dmjtx0bhhshvg" path="res://Assets/Images/LogoNGAracerPixel.png" id="8_imu5v"]
 
 [node name="Main" type="Control" unique_id=1526768679]
 layout_mode = 3
@@ -45,8 +46,8 @@ theme_override_constants/margin_bottom = 12
 
 [node name="GridContainer" type="GridContainer" parent="MC" unique_id=1112195822]
 layout_mode = 2
-theme_override_constants/h_separation = 12
-theme_override_constants/v_separation = 12
+theme_override_constants/h_separation = 100
+theme_override_constants/v_separation = 100
 columns = 2
 
 [node name="TrackSelector" parent="MC/GridContainer" unique_id=153417586 instance=ExtResource("2_ckqhe")]
@@ -64,3 +65,20 @@ track_info = ExtResource("5_imu5v")
 [node name="TrackSelector4" parent="MC/GridContainer" unique_id=37960312 instance=ExtResource("2_ckqhe")]
 layout_mode = 2
 track_info = ExtResource("6_a0fht")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=627952512]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -125.0
+offset_top = -125.0
+offset_right = 125.0
+offset_bottom = 125.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -6.2831855
+texture = ExtResource("8_imu5v")
+expand_mode = 1

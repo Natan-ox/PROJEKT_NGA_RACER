@@ -251,6 +251,7 @@ position = Vector2(210, 548)
 
 [node name="CpuCar" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="1" unique_id=637499860]
 position = Vector2(217.00002, 512)
+skill = 0.31
 
 [node name="CpuCar2" parent="CarsHolder" parent_id_path=PackedInt32Array(1577156834) index="2" unique_id=1104992356]
 position = Vector2(269.00003, 520)

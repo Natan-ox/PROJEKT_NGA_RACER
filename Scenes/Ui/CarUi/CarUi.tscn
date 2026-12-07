@@ -2,18 +2,29 @@
 
 [ext_resource type="Script" uid="uid://oft44lp2oqal" path="res://Scenes/Ui/CarUi/CarUi.gd" id="1_lrv2o"]
 [ext_resource type="LabelSettings" uid="uid://bgbhgiu2gty7u" path="res://Resources/UiLabel14.tres" id="1_qqw0r"]
+[ext_resource type="Texture2D" uid="uid://pndhsqg7v7iu" path="res://Assets/Images/CarBlue.png" id="3_tn4bn"]
 
 [node name="CarUi" type="VBoxContainer" unique_id=161374217]
-visible = false
 offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_lrv2o")
 
-[node name="NameLabel" type="Label" parent="." unique_id=92754909]
+[node name="HB" type="HBoxContainer" parent="." unique_id=1690093928]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NameLabel" type="Label" parent="HB" unique_id=92754909]
 layout_mode = 2
 text = "nazwa"
 label_settings = ExtResource("1_qqw0r")
 vertical_alignment = 1
+
+[node name="CarTexture" type="TextureRect" parent="HB" unique_id=1406727232]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("3_tn4bn")
+expand_mode = 1
+stretch_mode = 4
 
 [node name="LapLabel" type="Label" parent="." unique_id=891578801]
 layout_mode = 2

@@ -9,6 +9,7 @@ const WAYPOINT = preload("res://Scenes/Waypoint/Waypoint.tscn")
 
 @export var interval: float = 50.0
 @export var grid_space: float = 75.0
+@export var max_path_devation: float = 75.0
 @export var radius_curve: Curve
 
 var _waypoints: Array[Waypoint]
@@ -53,12 +54,17 @@ func generate_waypoints(holder: Node) -> void:
 		progress += interval
 	await get_tree().physics_frame
 
+func setup_wp_collisions() -> void:
+	for wp in _waypoints:
+		wp.set_collider_data(max_path_devation)
+
 func build_waypoint_data(holder: Node) -> void:
 	_waypoints.clear()
 	await generate_waypoints(holder)
 	connect_waypoints()
 	calculate_radius()
-	
+	await get_tree().physics_frame
+	setup_wp_collisions()
 	for wp in _waypoints: print(wp)
 	
 	build_completed.emit()

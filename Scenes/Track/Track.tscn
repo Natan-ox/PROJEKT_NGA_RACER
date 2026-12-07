@@ -78,11 +78,14 @@ rotation = -2.4620855
 [node name="PlayerCar" parent="CarsHolder" unique_id=742517224 instance=ExtResource("20_jwe73")]
 position = Vector2(525, 486.99997)
 rotation = 0.15898906
+car_name = "Gracz"
 car_number = 1
 
 [node name="CpuCar" parent="CarsHolder" unique_id=637499860 instance=ExtResource("21_whiey")]
 position = Vector2(536.99994, 435.00003)
 rotation = 0.19754106
+debug = false
+skill = 0.5
 car_texture = ExtResource("22_ycchi")
 car_name = "Daffy"
 car_number = 2
@@ -90,6 +93,8 @@ car_number = 2
 [node name="CpuCar2" parent="CarsHolder" unique_id=1104992356 instance=ExtResource("21_whiey")]
 position = Vector2(601, 453.00003)
 rotation = 0.19754106
+debug = false
+skill = 0.3
 max_top_speed_limit = 300.0
 min_top_speed_limit = 250.0
 car_texture = ExtResource("23_vjbwr")
@@ -99,6 +104,8 @@ car_number = 3
 [node name="CpuCar3" parent="CarsHolder" unique_id=1815234400 instance=ExtResource("21_whiey")]
 position = Vector2(589, 502.00003)
 rotation = 0.19754106
+debug = false
+skill = 0.65
 max_top_speed_limit = 320.0
 min_top_speed_limit = 270.0
 car_texture = ExtResource("24_fvsc6")
@@ -118,7 +125,7 @@ total_laps = 3
 
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=708021080]
 stream = ExtResource("14_cc6kv")
-volume_db = -80.0
+volume_db = -25.0
 autoplay = true
 parameters/looping = true
 

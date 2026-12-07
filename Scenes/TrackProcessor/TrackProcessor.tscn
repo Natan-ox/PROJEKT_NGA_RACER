@@ -9,6 +9,4 @@ point_count = 3
 [node name="TrackProcessor" type="PathFollow2D" unique_id=1415822981]
 loop = false
 script = ExtResource("1_gdbed")
-interval = null
-grid_space = null
 radius_curve = SubResource("Curve_jmydh")
